@@ -1,4 +1,4 @@
-#Server-wide Overworld sky and lunar travel mode. Vanilla keeps the original sky and midnight travel window. Special uses modeled celestial bodies and permits travel when the Moon is overhead. Applies to every player.
+#Controls Overworld celestial motion and lunar travel. Vanilla keeps the original orbits and midnight travel window. Special uses realistic orbits and permits travel when the Moon is overhead. Rendering style is selected by each client.
 #Allowed Values: VANILLA, SPECIAL
 overworld_sky_mode = "VANILLA"
 
@@ -425,9 +425,9 @@ overworld_sky_mode = "VANILLA"
 	storage_undo_depth = 4
 	#Controls the maximum heat the Heat Collector can accumulate (in kW)
 	#The super_heat advancement requires reaching 4096
-	# Default: 4096
+	# Default: 8192
 	# Range: 1 ~ 1048576
-	heat_collector_max_output_power = 4096
+	heat_collector_max_output_power = 8192
 	#Controls the interval of power grid logic (in ticks)
 	#It is also the unit of the FE/t accounting
 	# Default: 20
