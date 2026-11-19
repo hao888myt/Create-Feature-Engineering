@@ -30,6 +30,10 @@ contextTokens = 131072
 # Default: 4
 # Range: 2 ~ 12
 noProgressTurns = 4
+#Editor UI size: a positive integer selects a GUI scale;
+#'native' follows Minecraft's GUI Scale setting.
+#The initial 'default' value preserves the previous resolution-based scale and is displayed as a number.
+editorUiScale = "default"
 
 [ai]
 	#API base URL. Leave empty to use the selected protocol's default.
