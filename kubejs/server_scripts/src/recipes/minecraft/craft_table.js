@@ -9,6 +9,8 @@ ServerEvents.recipes(event => {
         "anvilcraft:big_red_button",
         "create:crafting/appliances/crafting_blueprint",
 
+        "anvilcraft:item_splitter",
+
         "create:crafting/kinetics/gearbox",
         "create:crafting/kinetics/vertical_gearbox",
         "create:crafting/kinetics/clutch",
