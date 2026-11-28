@@ -15,20 +15,13 @@
 	quests: [
 		{
 			dependencies: ["7D94D60CA24E34D9"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "create_fantasizing:block_placer"
 			}
 			id: "44183795B328B39C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
-				{
-					id: "28EFA20077652B6F"
-					item: {
-						count: 1
-						id: "create_feature_engineering:net_creater"
-					}
-					type: "item"
-				}
 				{
 					id: "5D951F5FE254E7DF"
 					item: {
@@ -120,6 +113,22 @@
 					}
 					type: "item"
 				}
+				{
+					id: "696B0C358217E056"
+					item: {
+						count: 1
+						id: "anvilcraft:shulker_terminal"
+					}
+					type: "item"
+				}
+				{
+					id: "7941E4418D9469CF"
+					item: {
+						count: 1
+						id: "anvilcraft:shulker_container"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				id: "149DAF87CF727370"
@@ -130,6 +139,7 @@
 		}
 		{
 			dependencies: ["7D94D60CA24E34D9"]
+			entity_vis_size: 1.0f
 			id: "3DFCF25B31E88B9F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -141,6 +151,7 @@
 		}
 		{
 			dependencies: ["7D94D60CA24E34D9"]
+			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			icon: {
 				id: "minecraft:debug_stick"
@@ -156,6 +167,7 @@
 		}
 		{
 			dependencies: ["05064BEC5C7DF9F4"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "ftbquests:book"
 			}
@@ -169,6 +181,7 @@
 			y: -3.5d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "44D8620D8289DB2D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -205,6 +218,7 @@
 			y: -3.5d
 		}
 		{
+			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:honey_bottle"
 			}
@@ -278,6 +292,7 @@
 		}
 		{
 			dependencies: ["44D8620D8289DB2D"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:polished_deepslate_slab"
 			}
@@ -292,6 +307,7 @@
 		}
 		{
 			dependencies: ["3C98998953C1C30A"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:name_tag"
 			}
@@ -305,6 +321,7 @@
 			y: -3.5d
 		}
 		{
+			entity_vis_size: 1.0f
 			icon: {
 				id: "spectrum:pedestal_all_basic"
 			}

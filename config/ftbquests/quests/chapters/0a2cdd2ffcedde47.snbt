@@ -14,81 +14,240 @@
 	quest_links: [ ]
 	quests: [
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:glyph_toss"
+			}
 			id: "50EB3D20E4709F44"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "36C41173109DF2CA"
-				item: { count: 1, id: "ars_nouveau:glyph_toss" }
-				type: "item"
+				id: "5AD2FB5EDBB007B8"
+				type: "checkmark"
 			}]
-			x: -3.0d
-			y: -2.0d
+			x: -2.0d
+			y: 3.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:glyph_lightning"
+			}
 			id: "47F73B682FC6AFC1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "2F35090462FA2BB1"
-				item: { count: 1, id: "ars_nouveau:glyph_lightning" }
-				type: "item"
+				id: "4FE6416AFF356B0C"
+				type: "checkmark"
 			}]
-			x: -1.0d
-			y: -2.0d
+			x: 1.0d
+			y: 3.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:bastion_pod"
+			}
 			id: "33500F642F586416"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "3DE105EE1E8DF780"
-				item: { count: 1, id: "ars_nouveau:bastion_pod" }
-				type: "item"
+				id: "68599EBCB620B128"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:agronomic_sourcelink"
+			}
+			id: "69B9588F540C355C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6533770563ECD5CC"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:spell_sensor"
+			}
+			id: "1C8869CA128B007E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1939F932313BA122"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:glyph_crush"
+			}
+			id: "464FC9CFDD8F88CA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F3F55AC8B0FB212"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_creo:starbuncle_wheel"
+			}
+			id: "2964218B718C53A8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "12CD9C2371136327"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:volcanic_sourcelink"
+			}
+			id: "31B85CCA41807076"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "46292749E64ED6AE"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:source_jar"
+			}
+			id: "774683F45B5B2C43"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "789B66F2542FB5FA"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:relay"
+			}
+			id: "1DA949F07B9E2B71"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F542ADC8F15EAD6"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:starbuncle_charm"
+			}
+			id: "2B0033EDF7C5B8E5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3087F35AF96F5CC8"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:amethyst_golem_charm"
+			}
+			id: "38834F19A5338B40"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E22E590BCD9CF3A"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "starbunclemania:fluid_sourcelink"
+			}
+			id: "622A5D9C3BB65362"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7021CD3E73185AE5"
+				type: "checkmark"
 			}]
 			x: 1.0d
 			y: -2.0d
 		}
 		{
-			id: "69B9588F540C355C"
+			entity_vis_size: 1.0f
+			id: "3CB59A17CE928C3F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "5F043DD61EE66ACC"
-				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				id: "423387BC5F5488AF"
+				item: { count: 1, id: "ars_nouveau:relay_splitter" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.0d
+			x: -2.0d
+			y: 0.5d
 		}
 		{
-			id: "1C8869CA128B007E"
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:enchanting_apparatus"
+			}
+			id: "06EDD55509F031A5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "3BDB18A3AFA08C48"
-				item: { count: 1, id: "ars_nouveau:spell_sensor" }
-				type: "item"
+				id: "6FA511487ACECD24"
+				type: "checkmark"
 			}]
-			x: 3.0d
-			y: -2.0d
+			x: 1.0d
+			y: 6.5d
 		}
 		{
-			id: "464FC9CFDD8F88CA"
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:glyph_gravity"
+			}
+			id: "6289D1D87DE8E721"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "094609A6C0F488ED"
-				item: { count: 1, id: "ars_nouveau:glyph_crush" }
-				type: "item"
+				id: "0A604082A912E232"
+				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -2.0d
+			x: 4.0d
+			y: 3.5d
 		}
 		{
-			id: "2964218B718C53A8"
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:wololo"
+			}
+			id: "6A3C1BF7C5B49803"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "5AF2253524EB796E"
-				item: { count: 1, id: "ars_creo:starbuncle_wheel" }
-				type: "item"
+				id: "6E915C6CD8AD7956"
+				type: "checkmark"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: 7.0d
+			y: 3.5d
 		}
 	]
 }

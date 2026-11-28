@@ -12,5 +12,118 @@
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:bottle_of_fading"
+			}
+			id: "6B3B541529E18003"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "67B6A9E5B7F9F5AB"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:block_breaker"
+			}
+			id: "639C1E135F8299D2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4225BE4972570B92"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:midnight_solution_bucket"
+			}
+			id: "179BC15C96873D71"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31DF25146F3434A8"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:slime_idol"
+			}
+			id: "1B28AA38D2F0F222"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A05C9073AA6F880"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "4CFB0DCAB13A1B44"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "230A351785A63D39"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:bottle_of_fading"
+			}
+			id: "0A9023835804A3CE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6CF594C26E8973B9"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:bottle_of_failing"
+			}
+			id: "6830E17F5FF85A95"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58A63FCCA74DC0A3"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "spectrum:bottle_of_ruin"
+			}
+			id: "746E6CE3DC7A286B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "33A37012E8122C04"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 5.5d
+		}
+	]
 }

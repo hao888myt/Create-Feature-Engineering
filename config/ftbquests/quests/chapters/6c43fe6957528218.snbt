@@ -14,6 +14,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			entity_vis_size: 1.0f
 			icon: {
 				id: "anvilcraft:mineral_fountain"
 			}
@@ -27,33 +28,60 @@
 			y: 1.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "anvilcraft:chute"
+			}
 			id: "364663FDAA81BEBA"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "082FABD944A2E8CA"
-					item: { count: 1, id: "anvilcraft:chute" }
-					type: "item"
-				}
-				{
-					id: "28EBF772D3543F8C"
-					item: { count: 1, id: "anvilcraft:magnetic_chute" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7BD05A537C7B579B"
+				type: "checkmark"
+			}]
 			x: 4.5d
 			y: 1.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "anvilcraft:batch_crafter"
+			}
 			id: "71F308B51EA085FC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "59B4D82C05C7A04A"
-				item: { count: 1, id: "anvilcraft:batch_cutter" }
-				type: "item"
+				id: "6E730DAAE54A9F5A"
+				type: "checkmark"
 			}]
 			x: 7.5d
 			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "anvilcraft:induction_light"
+			}
+			id: "57C1685315DF9F5F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2CE2D9D28CCA779D"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "anvilcraft:neoforge"
+			}
+			id: "7282ED707659A566"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "429F80F36DD394A4"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.5d
 		}
 	]
 }

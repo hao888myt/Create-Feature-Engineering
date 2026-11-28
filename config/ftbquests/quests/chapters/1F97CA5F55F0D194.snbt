@@ -16,6 +16,7 @@
 	quests: [
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			id: "78556B013177F55E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -37,6 +38,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "3BF1C6C79BACA9CC"
 			optional: true
@@ -61,6 +63,7 @@
 		}
 		{
 			dependencies: ["0967F643A122987D"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "0A02C90B85481DB1"
 			optional: true
@@ -85,6 +88,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			id: "0967F643A122987D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -106,6 +110,7 @@
 		}
 		{
 			dependencies: ["07C32E95DB270A93"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "spectrum:pedestal_all_basic"
 			}
@@ -130,6 +135,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			id: "4CBF552AC0CACA3D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -151,6 +157,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			id: "636CDC03AA962BC3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -179,6 +186,7 @@
 		}
 		{
 			dependencies: ["636CDC03AA962BC3"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "721704485A50C074"
@@ -242,6 +250,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			id: "22ECA20DF1049510"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -304,6 +313,7 @@
 				"4CBF552AC0CACA3D"
 				"636CDC03AA962BC3"
 			]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "664466851CAFC260"
@@ -320,6 +330,7 @@
 		}
 		{
 			dependencies: ["4CBF552AC0CACA3D"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "34BE0346A1611946"
@@ -336,6 +347,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "7BD08E4CD6DFAC3A"
 			optional: true
@@ -353,6 +365,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "7808D50C186D1BC5"
 			quest_enhance_disable_scroll_paging: false
@@ -384,6 +397,7 @@
 		}
 		{
 			dependencies: ["1D9F96BE55FD6F5C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "2A4225B4370512D8"
 			quest_enhance_disable_scroll_paging: false
@@ -397,6 +411,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "6E5EC1E4CBE9167B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -418,6 +433,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "07F366D0D1A59691"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -439,6 +455,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "47D2041BF81684AA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -460,6 +477,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "320B227D9A22BA24"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -481,6 +499,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "59ACEC61AA3848B2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -502,6 +521,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "3AA8FDE08646E683"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -523,6 +543,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "557AA84DAFC58267"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -544,6 +565,7 @@
 		}
 		{
 			dependencies: ["53327EB8D9D8497F"]
+			entity_vis_size: 1.0f
 			id: "4236F0FB7668D11C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -569,6 +591,7 @@
 				"2A4225B4370512D8"
 				"7808D50C186D1BC5"
 			]
+			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			id: "53327EB8D9D8497F"
 			quest_enhance_disable_scroll_paging: false
@@ -620,6 +643,7 @@
 				"4236F0FB7668D11C"
 				"3AA8FDE08646E683"
 			]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "ars_nouveau:manipulation_essence"
 			}
@@ -636,6 +660,7 @@
 		}
 		{
 			dependencies: ["4236F0FB7668D11C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "6F5B4A844428FA56"
 			optional: true

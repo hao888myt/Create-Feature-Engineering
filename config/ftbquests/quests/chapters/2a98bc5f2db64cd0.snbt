@@ -15,6 +15,7 @@
 	quests: [
 		{
 			dependencies: ["2158529D730212B0"]
+			entity_vis_size: 1.0f
 			id: "60F65E0A6D59D48E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -30,6 +31,7 @@
 				"7156EF2B49E776E7"
 				"7C55A2642D551F8A"
 			]
+			entity_vis_size: 1.0f
 			id: "2158529D730212B0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -42,6 +44,7 @@
 		}
 		{
 			dependencies: ["0A47990316D1B43E"]
+			entity_vis_size: 1.0f
 			id: "7156EF2B49E776E7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -54,6 +57,7 @@
 		}
 		{
 			dependencies: ["4F6B46E999E22395"]
+			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			id: "7C55A2642D551F8A"
 			quest_enhance_disable_scroll_paging: false
@@ -67,6 +71,7 @@
 		}
 		{
 			dependencies: ["4F6B46E999E22395"]
+			entity_vis_size: 1.0f
 			id: "0A47990316D1B43E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -79,6 +84,7 @@
 		}
 		{
 			dependencies: ["4F6B46E999E22395"]
+			entity_vis_size: 1.0f
 			id: "62194100A3ABC4D1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -91,6 +97,7 @@
 		}
 		{
 			dependencies: ["299F348024C41402"]
+			entity_vis_size: 1.0f
 			id: "4F6B46E999E22395"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -103,6 +110,7 @@
 		}
 		{
 			dependencies: ["47025701CAB3D813"]
+			entity_vis_size: 1.0f
 			id: "299F348024C41402"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -115,6 +123,7 @@
 		}
 		{
 			dependencies: ["2976470F12951FF9"]
+			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
 			id: "47025701CAB3D813"
 			quest_enhance_disable_scroll_paging: false
@@ -131,6 +140,7 @@
 				"7156EF2B49E776E7"
 				"7C55A2642D551F8A"
 			]
+			entity_vis_size: 1.0f
 			id: "59A0CD2ED25DD58E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -143,6 +153,7 @@
 		}
 		{
 			dependencies: ["59A0CD2ED25DD58E"]
+			entity_vis_size: 1.0f
 			id: "7A25A4E85B6D4211"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -158,6 +169,7 @@
 				"7A25A4E85B6D4211"
 				"60F65E0A6D59D48E"
 			]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "ratatouille:spreader"
 			}

@@ -14,148 +14,244 @@
 	quest_links: [ ]
 	quests: [
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:andesite_funnel"
+			}
 			id: "6F9BFDECFB1A70AA"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "14E11A20C57BD7AC"
-					item: { count: 1, id: "create:andesite_funnel" }
-					type: "item"
-				}
-				{
-					id: "7C4DD06D18AFAEEB"
-					item: { count: 1, id: "create:brass_funnel" }
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -0.5d
-		}
-		{
-			id: "3633BE20DCEC7584"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "4DC9AF13B0F4DD6F"
-					item: { count: 1, id: "create:andesite_tunnel" }
-					type: "item"
-				}
-				{
-					id: "0BC17A7164BD2D44"
-					item: { count: 1, id: "create:brass_tunnel" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "50B3DD180B34EDBD"
+				type: "checkmark"
+			}]
 			x: 3.0d
 			y: -0.5d
 		}
 		{
-			id: "2D054F0C6ACCD11B"
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:andesite_tunnel"
+			}
+			id: "3633BE20DCEC7584"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "6CFD99A58DF147DD"
-				item: { count: 1, id: "create:package_frogport" }
-				type: "item"
+				id: "69D5BD9FF6011412"
+				type: "checkmark"
 			}]
 			x: 6.0d
 			y: -0.5d
 		}
 		{
-			id: "350147C13CFC4E29"
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "2D054F0C6ACCD11B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "6820FD4A1E2D9961"
-				item: { components: { "create:banktank_air": 9000 }, count: 1, id: "create_jetpack:jetpack" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: -0.5d
-		}
-		{
-			id: "7CD4EBF1315EC3F1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "43EB9CCA83ABC8B8"
-				item: { count: 1, id: "create:belt_connector" }
-				type: "item"
+				id: "6E52832236D2F2B3"
+				type: "checkmark"
 			}]
 			x: 12.0d
 			y: -0.5d
 		}
 		{
-			id: "0F8204C3BECBF358"
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"create:banktank_air": 9000
+				}
+				id: "create_jetpack:jetpack"
+			}
+			id: "350147C13CFC4E29"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "162893181CD3AC34"
-				item: { count: 1, id: "create:chain_conveyor" }
-				type: "item"
+				id: "756AF14167A55FDD"
+				type: "checkmark"
 			}]
-			x: 15.0d
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "7CD4EBF1315EC3F1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2B9517E61934B13B"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: -0.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:chain_conveyor"
+			}
+			id: "0F8204C3BECBF358"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3EA036930902EDAF"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:schematicannon"
+			}
 			id: "3A440FDBEECFC709"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "68B371D32791E51C"
-				item: { count: 1, id: "create:schematicannon" }
-				type: "item"
+				id: "36B78C9738AF855A"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 2.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:deployer"
+			}
 			id: "644A0F02FDC0931D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "59303D69BFE7CCE6"
-				item: { count: 1, id: "create:deployer" }
-				type: "item"
+				id: "5C661805259A3EFA"
+				type: "checkmark"
 			}]
 			x: 3.0d
 			y: 2.5d
 		}
 		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:mechanical_mixer"
+			}
 			id: "1F7A2AA64460CBBB"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "2E8A149A19823F33"
-					item: { count: 1, id: "create:mechanical_saw" }
-					type: "item"
-				}
-				{
-					id: "03BF65F06656E036"
-					item: { count: 1, id: "createaddition:rolling_mill" }
-					type: "item"
-				}
-				{
-					id: "0BE2C45DAD87EF7E"
-					item: { count: 1, id: "create:mechanical_press" }
-					type: "item"
-				}
-				{
-					id: "5723447763F2D72D"
-					item: { count: 1, id: "create:mechanical_mixer" }
-					type: "item"
-				}
-				{
-					id: "6C9152CC6783C2CE"
-					item: { count: 1, id: "createdieselgenerators:basin_lid" }
-					type: "item"
-				}
-				{
-					id: "541AE7ABC188DB5E"
-					item: { count: 1, id: "create:spout" }
-					type: "item"
-				}
-				{
-					id: "48B2DC4B9410A5AA"
-					item: { count: 1, id: "create:millstone" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2F1D5904F4089780"
+				type: "checkmark"
+			}]
 			x: 6.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "3E2B7E564F3F8751"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D094228E4CAAA05"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:brown_toolbox"
+			}
+			id: "1007B1723FD87720"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30C603335217AA78"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:fluid_tank"
+			}
+			id: "22510AF4A2F3AF41"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "134717C82F42857A"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:tree_fertilizer"
+			}
+			id: "77A9DED2C6743B3C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "392292605D26882B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:super_glue"
+			}
+			id: "1D9A6779D1D95FAA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3A15DB945340ED6A"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:basin"
+			}
+			id: "56F54CFE2C41D7FF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "344FCAF063AA2F0A"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:wrench"
+			}
+			id: "5FAD606E20E118AD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C881C9E111AAB26"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ratatouille:spreader"
+			}
+			id: "6F83624E8C356815"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0710E5F3ED55C52E"
+				type: "checkmark"
+			}]
+			x: 12.0d
 			y: 2.5d
 		}
 	]

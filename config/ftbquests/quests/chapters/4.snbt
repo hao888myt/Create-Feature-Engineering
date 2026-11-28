@@ -15,6 +15,7 @@
 	quests: [
 		{
 			dependencies: ["3AE197F566F36683"]
+			entity_vis_size: 1.0f
 			id: "33E6A6C827820E78"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -44,6 +45,7 @@
 		}
 		{
 			dependencies: ["3AE197F566F36683"]
+			entity_vis_size: 1.0f
 			hide_text_until_complete: true
 			id: "667728071B9FE72E"
 			quest_enhance_disable_scroll_paging: false
@@ -76,6 +78,7 @@
 		}
 		{
 			dependencies: ["1044B5A5D4E02FBC"]
+			entity_vis_size: 1.0f
 			id: "33C0C5C5B5ADB815"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -238,6 +241,7 @@
 		}
 		{
 			dependencies: ["33C0C5C5B5ADB815"]
+			entity_vis_size: 1.0f
 			id: "3AE197F566F36683"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -266,6 +270,7 @@
 		}
 		{
 			dependencies: ["33C0C5C5B5ADB815"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "1E446CD604AEE494"
 			optional: true
@@ -290,6 +295,7 @@
 		}
 		{
 			dependencies: ["33C0C5C5B5ADB815"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "07966FAE7BD94391"
 			optional: true
@@ -305,6 +311,7 @@
 		}
 		{
 			dependencies: ["33E6A6C827820E78"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "24C36327EA823145"
 			optional: true
@@ -320,6 +327,7 @@
 		}
 		{
 			dependencies: ["33E6A6C827820E78"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "239C2BF7A98E4CE4"
 			optional: true
@@ -335,6 +343,7 @@
 		}
 		{
 			dependencies: ["0E763CBABF6AF58B"]
+			entity_vis_size: 1.0f
 			id: "60E9BE47B665E715"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -349,6 +358,7 @@
 		}
 		{
 			dependencies: ["0E763CBABF6AF58B"]
+			entity_vis_size: 1.0f
 			id: "03E7A104623F3927"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -363,6 +373,7 @@
 		}
 		{
 			dependencies: ["0E763CBABF6AF58B"]
+			entity_vis_size: 1.0f
 			id: "0D44C03DF72C94C3"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -394,6 +405,7 @@
 		}
 		{
 			dependencies: ["0E763CBABF6AF58B"]
+			entity_vis_size: 1.0f
 			id: "13599C33C86372CE"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -425,6 +437,7 @@
 		}
 		{
 			dependencies: ["667728071B9FE72E"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			icon: {
 				id: "spectrum:provider_node"
@@ -442,6 +455,7 @@
 		}
 		{
 			dependencies: ["667728071B9FE72E"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "348D7DC443F19660"
 			optional: true
@@ -457,6 +471,7 @@
 		}
 		{
 			dependencies: ["33C0C5C5B5ADB815"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "4BA220A9DB2ADAA4"
 			optional: true
@@ -480,6 +495,7 @@
 		}
 		{
 			dependencies: ["667728071B9FE72E"]
+			entity_vis_size: 1.0f
 			id: "19FB78E84BC02171"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -501,6 +517,7 @@
 		}
 		{
 			dependencies: ["667728071B9FE72E"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "412FB610FDA98F93"
 			optional: true
@@ -516,6 +533,7 @@
 		}
 		{
 			dependencies: ["19FB78E84BC02171"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "spectrum:midnight_aberration"
 			}

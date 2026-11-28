@@ -21,6 +21,7 @@
 				"4B1EC6BB72C4DE14"
 				"299938D6CEB5F7CF"
 			]
+			entity_vis_size: 1.0f
 			id: "443C49B551AA6BEC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -57,6 +58,7 @@
 				"2958A9A8BB1489DD"
 				"5C88E6731536C9D3"
 			]
+			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			icon: {
 				components: {
@@ -88,15 +90,6 @@
 					}
 					type: "item"
 				}
-				{
-					count: 4
-					id: "7A1FC7C86CF4AAA3"
-					item: {
-						count: 1
-						id: "create_feature_engineering:singularity"
-					}
-					type: "item"
-				}
 			]
 			shape: "hexagon"
 			size: 2.0d
@@ -112,6 +105,7 @@
 		}
 		{
 			dependencies: ["443C49B551AA6BEC"]
+			entity_vis_size: 1.0f
 			id: "058AD91A0A40F254"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -133,6 +127,7 @@
 		}
 		{
 			dependencies: ["058AD91A0A40F254"]
+			entity_vis_size: 1.0f
 			id: "5C88E6731536C9D3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -154,6 +149,7 @@
 		}
 		{
 			dependencies: ["058AD91A0A40F254"]
+			entity_vis_size: 1.0f
 			id: "2958A9A8BB1489DD"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -174,6 +170,7 @@
 			y: -1.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			icon: {
 				id: "minecraft:iron_ingot"
 			}
@@ -204,6 +201,7 @@
 			y: -1.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "299938D6CEB5F7CF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -236,6 +234,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "5D34B9FBA1E61A16"
 			optional: true
@@ -262,6 +261,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "47E68A49C36A7AA3"
 			optional: true
@@ -283,6 +283,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			id: "0D0D6FC46178465D"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -296,6 +297,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			id: "0F22198E4ED3E28B"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -309,6 +311,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			id: "6823412C14646D27"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -322,6 +325,7 @@
 		}
 		{
 			dependencies: ["44183795B328B39C"]
+			entity_vis_size: 1.0f
 			id: "1A24080259DB3FC9"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -336,6 +340,7 @@
 		}
 		{
 			dependencies: ["44183795B328B39C"]
+			entity_vis_size: 1.0f
 			id: "0FCC72B73099613A"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -350,6 +355,7 @@
 		}
 		{
 			dependencies: ["44183795B328B39C"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "3DE0F8C0150ED47F"
 			optional: true
@@ -362,6 +368,20 @@
 			}]
 			x: -1.5d
 			y: -3.0d
+		}
+		{
+			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
+			id: "2A3FDCA2950BBEC3"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C5D72C5D541EDB4"
+				item: { count: 1, id: "create_biotech:power_belt_connector" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
 		}
 	]
 }

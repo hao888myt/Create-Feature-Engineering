@@ -3,11 +3,105 @@
 	default_quest_shape: ""
 	filename: "4dadcd984dd7785a"
 	group: "12CF6200B3616D13"
+	icon: {
+		id: "minecraft:debug_stick"
+	}
 	id: "4DADCD984DD7785A"
 	images: [ ]
 	order_index: 4
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "alexsmobs:laviathan"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 5.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			id: "22025B12E7DDDB4B"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
+			tasks: [{
+				id: "5299A6A8F21D4C95"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "minecraft:snow_golem"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.2f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						quest_enhance_entity_model: "minecraft:snow_golem"
+					}
+				}
+				id: "minecraft:snow_golem_spawn_egg"
+			}
+			id: "54A43110DB6B4535"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3275FFB7B35AE3E9"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "alexsmobs:straddler"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.5f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
+			id: "3121F7CFDB9F6C5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "60B9B2E27CFBE4FD"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+	]
 }

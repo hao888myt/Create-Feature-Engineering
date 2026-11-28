@@ -18,6 +18,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			entity_vis_size: 1.0f
 			id: "4444698167A9FFF7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -41,6 +42,7 @@
 			y: 0.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "65898C5F49400F10"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -52,6 +54,7 @@
 			y: 0.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "0245E0A3F532BF99"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -75,6 +78,7 @@
 			y: 0.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "2C588EA2E8443AE6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -86,6 +90,7 @@
 			y: 0.0d
 		}
 		{
+			entity_vis_size: 1.0f
 			id: "772CDB6141CAFB91"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

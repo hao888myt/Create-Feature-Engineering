@@ -21,6 +21,7 @@
 				"2CD176392654CC71"
 				"0F51DA3ADABDFEF6"
 			]
+			entity_vis_size: 1.0f
 			id: "40A6A23ECCD49D95"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -42,6 +43,7 @@
 		}
 		{
 			dependencies: ["2CD176392654CC71"]
+			entity_vis_size: 1.0f
 			id: "0B7B2EF79E473657"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -63,6 +65,7 @@
 		}
 		{
 			dependencies: ["081C29F3533E2233"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "2CD176392654CC71"
@@ -97,6 +100,7 @@
 		}
 		{
 			dependencies: ["2436480A1639B679"]
+			entity_vis_size: 1.0f
 			id: "3060868EC927C45F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -118,6 +122,7 @@
 		}
 		{
 			dependencies: ["081C29F3533E2233"]
+			entity_vis_size: 1.0f
 			id: "4238F72FCB243CC1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -139,6 +144,7 @@
 		}
 		{
 			dependencies: ["6C1A6569BB40FD6E"]
+			entity_vis_size: 1.0f
 			id: "0F51DA3ADABDFEF6"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -160,6 +166,7 @@
 		}
 		{
 			dependencies: ["4238F72FCB243CC1"]
+			entity_vis_size: 1.0f
 			id: "6C1A6569BB40FD6E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -181,6 +188,7 @@
 		}
 		{
 			dependencies: ["4238F72FCB243CC1"]
+			entity_vis_size: 1.0f
 			id: "306527F57E58773B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -202,6 +210,7 @@
 		}
 		{
 			dependencies: ["306527F57E58773B"]
+			entity_vis_size: 1.0f
 			id: "2436480A1639B679"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -227,6 +236,7 @@
 				"40A6A23ECCD49D95"
 				"0B7B2EF79E473657"
 			]
+			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			icon: {
 				components: {
@@ -258,15 +268,6 @@
 					}
 					type: "item"
 				}
-				{
-					count: 8
-					id: "1B5A41C68BF44C3F"
-					item: {
-						count: 1
-						id: "create_feature_engineering:singularity"
-					}
-					type: "item"
-				}
 			]
 			shape: "hexagon"
 			size: 2.0d
@@ -288,6 +289,7 @@
 		}
 		{
 			dependencies: ["3683E4EA336FD602"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "72CD6756D68606EC"
@@ -306,11 +308,12 @@
 				item: { count: 1, id: "create_fantasizing:andesite_crate" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 13.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["3683E4EA336FD602"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "28D45F7C2C122ECF"
 			optional: true
@@ -320,11 +323,12 @@
 				item: { count: 1, id: "anvilcraft_pigsplus:block_breaker" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: -2.5d
+			x: 11.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3683E4EA336FD602"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "10A56D7B4EE03F22"
 			optional: true
@@ -341,11 +345,12 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
+			x: 13.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["3683E4EA336FD602"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "5E6EAADE246171C0"
 			optional: true
@@ -355,11 +360,12 @@
 				item: { count: 1, id: "create:cart_assembler" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 13.5d
 			y: -4.5d
 		}
 		{
 			dependencies: ["6C1A6569BB40FD6E"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "1BF102DE45FCC1DF"
 			optional: true
@@ -384,6 +390,7 @@
 		}
 		{
 			dependencies: ["081C29F3533E2233"]
+			entity_vis_size: 1.0f
 			icon: {
 				id: "create:brass_ingot"
 			}
@@ -419,6 +426,7 @@
 		}
 		{
 			dependencies: ["02863465E853724C"]
+			entity_vis_size: 1.0f
 			hide_until_deps_complete: true
 			id: "081C29F3533E2233"
 			quest_enhance_disable_scroll_paging: false
@@ -440,6 +448,7 @@
 		}
 		{
 			dependencies: ["72CD6756D68606EC"]
+			entity_vis_size: 1.0f
 			id: "450A664333D0A313"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -455,11 +464,12 @@
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: -4.5d
+			x: 15.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["72CD6756D68606EC"]
+			entity_vis_size: 1.0f
 			id: "0A5AC1C3B07FEAAC"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -475,11 +485,12 @@
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: -0.5d
+			x: 15.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["306527F57E58773B"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "743E3A1B706E1BCE"
 			optional: true
@@ -496,6 +507,7 @@
 		}
 		{
 			dependencies: ["3060868EC927C45F"]
+			entity_vis_size: 1.0f
 			hide_dependency_lines: true
 			id: "2216B77CDAB37B27"
 			optional: true
@@ -508,6 +520,27 @@
 			}]
 			x: 6.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["3683E4EA336FD602"]
+			entity_vis_size: 1.0f
+			id: "29B411C4AD9783AE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "15973A375E68F25F"
+					item: { count: 1, id: "anvilcraft:overflow_chute" }
+					type: "item"
+				}
+				{
+					id: "335945F0CE1C6AAE"
+					item: { count: 1, id: "anvilcraft_pigsplus:reverse_overflow_chute" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -3.5d
 		}
 	]
 }

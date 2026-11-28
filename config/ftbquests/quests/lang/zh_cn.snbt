@@ -52,10 +52,13 @@
 	]
 	quest.058AD91A0A40F254.quest_subtitle: "我去我过滤没设置！"
 	quest.058AD91A0A40F254.title: "安山栏杆、安山脚手架、安山..."
+	quest.061E99AD928C6330.quest_desc: ["可以通过&b粉碎&r&e闪长岩&r获得&e石英砂&r，再&b过筛&r或者&b批量洗涤&r来获得石英"]
 	quest.063925AA5CD0F333.quest_desc: [
 		"当前阶段&c并没有什么好的批量合成的方式&r"
 		"建议使用原版的&b合成器&r来进行&a批量合成&r"
 	]
+	quest.06EDD55509F031A5.quest_desc: ["&b附魔装置&r的&e工作时长&r变为50gt"]
+	quest.06EDD55509F031A5.title: "附魔装置"
 	quest.07966FAE7BD94391.quest_subtitle: "一把抓住，顷刻炼化"
 	quest.07C32E95DB270A93.quest_desc: ["恭喜，你已经完成了魔法线的第一章！"]
 	quest.07C32E95DB270A93.title: "七彩世界 完成！"
@@ -68,7 +71,7 @@
 	quest.089884184087F6DA.quest_desc: [
 		"紫水晶傀儡功能繁多，有以下行为："
 		"&e催生、收获、拾取、存放、转化"
-		"&7具体可以在思索中查看（WIP）"
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"38834F19A5338B40\" } } ]"
 	]
 	quest.089884184087F6DA.quest_subtitle: "这傀儡掺了金坷垃？"
 	quest.0967F643A122987D.quest_desc: [
@@ -78,6 +81,208 @@
 	quest.0967F643A122987D.title: "这是什么新矿物？"
 	quest.0A02C90B85481DB1.quest_desc: [
 		"&b火山魔源&r通道可以&e通过燃烧物品产生魔源&r"
+		"工作周期为20gt"
+		""
+		"[ { \"text\": \"详细介绍\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"31B85CCA41807076\" } } ]"
+	]
+	quest.0A607FD0C954AC89.quest_subtitle: "让无生命的物体开开智"
+	quest.0A9023835804A3CE.quest_desc: [
+		"&b褪解微生物&r可以转化带有&e下列标签之一&r的作物方块"
+		"#spectrum:decay/fading_special_conversions"
+		"#spectrum:decay/fading_conversions"
+		""
+		"比如彩色树叶和苔藓块，&e前者掉落的植本质更多，后者则只会掉落一个"
+	]
+	quest.0A9023835804A3CE.title: "褪解之瓶"
+	quest.0B7B2EF79E473657.quest_desc: ["&b安山漏斗&r可以&65gt输出1次物品&r，单个&b安山漏斗&r即可满足单个&b机械手&r的输入需求"]
+	quest.0B7B2EF79E473657.title: "好快的漏斗"
+	quest.0CD7119D43A5DB42.quest_desc: [
+		"&e魔源宝石&r和&e魔源石&r是魔法线的基本材料，后续合成会大量用到"
+		"魔源宝石可以通过&b粉碎之魔符&r粉碎&e水晶块&r获得&7（不是磨制水晶块）&r"
+		"而魔源石可以用&e石头和魔源宝石&r在&b七彩基座&r上合成"
+	]
+	quest.0CD7119D43A5DB42.title: "基本材料"
+	quest.0D0D6FC46178465D.quest_desc: [
+		"跑来跑去太累了...造机器爬上爬下也很麻烦，不如做个&b喷气背包&r吧"
+		""
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"350147C13CFC4E29\" } } ]"
+	]
+	quest.0D2BC3E40E34ED0F.quest_desc: [
+		"紫水晶碎片是魔法的基础，收集一些吧"
+		"紫水晶也可以制作工具，自带附魔、耐久较高"
+	]
+	quest.0D44C03DF72C94C3.title: "绘彩物品节点"
+	quest.0E763CBABF6AF58B.quest_desc: [
+		"&b绘彩网络&r是&d魔法线&r的另一种物流方式，&e支持短距离的无线运输&r"
+		""
+		"&b绘彩节点&r可以被&b画笔&r染色，&e同色的绘彩节点才能相互连接"
+	]
+	quest.0E763CBABF6AF58B.quest_subtitle: "物联网"
+	quest.0E763CBABF6AF58B.title: "绘彩网络"
+	quest.0F22198E4ED3E28B.quest_subtitle: "奴役星宝石兽是可耻的！"
+	quest.0F51DA3ADABDFEF6.quest_desc: [
+		"&e树脂&r经过&b烘烤&r后，就变成了富有弹性的&e橡胶&r，是制作传送带的好原料"
+		"&7（是烟熏配方，不是冶炼！）"
+	]
+	quest.0F8204C3BECBF358.quest_desc: [
+		"去除了&b锁链传动轮&r的连接方位限制"
+		"&e连接长度&r从32格提升到64格"
+	]
+	quest.0F8204C3BECBF358.title: "锁链传动轮"
+	quest.0FCC72B73099613A.quest_subtitle: "我去，reach！"
+	quest.1007B1723FD87720.quest_desc: ["&b工具箱&r放在&e饰品栏或胸甲栏&r中也可以使用了"]
+	quest.1007B1723FD87720.title: "随身工具箱"
+	quest.1044B5A5D4E02FBC.title: "纯粹之色 完成！"
+	quest.10A56D7B4EE03F22.title: "起重机"
+	quest.122F631B4B3489B6.quest_desc: [
+		"水晶是可以再生的，但是其生长速度出奇地慢"
+		"也许有什么手段可以加速生长？"
+	]
+	quest.12CFCA114A05E628.quest_desc: [
+		"彩色树上收获下来的是这种带有魔法的颜料，&e比原版的染料更加高效、纯粹"
+		""
+		"用&e颜料&r制作彩色树苗&6原料利用率更高"
+	]
+	quest.12CFCA114A05E628.quest_subtitle: "怎么你也少了5种颜色"
+	quest.12CFCA114A05E628.title: "魔法颜料"
+	quest.13599C33C86372CE.title: "绘彩流体节点"
+	quest.179BC15C96873D71.quest_desc: ["&b午夜溶液&r的&e伤害间隔&r变为10gt，&e主世界伤害倍率&r从1.0变为4.0"]
+	quest.179BC15C96873D71.title: "午夜溶液"
+	quest.17EAD2B881581EC8.quest_desc: ["&b板条箱&r可以自由调节容量，在前期没有黄铜科技的时候可以&e用于限制输出数量&r"]
+	quest.19FB78E84BC02171.quest_desc: ["&c请一定保证你的地板不是什么自然方块（比如泥土、草方块、雪块），不然出意外了后果自负&r"]
+	quest.19FB78E84BC02171.quest_subtitle: "风险很高的样子"
+	quest.19FB78E84BC02171.title: "完美化合物？"
+	quest.1A24080259DB3FC9.quest_subtitle: "想按多久按多久"
+	quest.1AFE35E67823BF42.quest_subtitle: "不建议在家里使用"
+	quest.1B17C842506F76B4.quest_desc: [
+		"&b搅拌器&r在这里显得&c有些低效了&r"
+		"可以使用原版的&b合成器&r来合成&e大小齿轮&r"
+	]
+	quest.1B28AA38D2F0F222.quest_desc: ["&b魔盒&r的&e冷却时间&r由40gt变为10gt"]
+	quest.1B28AA38D2F0F222.title: "魔盒的冷却"
+	quest.1BF102DE45FCC1DF.quest_desc: ["&b树脂块&r可以捕捉&e中小型的生物，包括敌对生物，但是捕捉敌对生物需要使用虚弱药水"]
+	quest.1BF102DE45FCC1DF.quest_subtitle: "精灵球？"
+	quest.1C8869CA128B007E.quest_desc: ["&b法术感测器&r的&e激活时长&r从40gt变为2gt"]
+	quest.1C8869CA128B007E.title: "法术感测器"
+	quest.1D978A29B3259D5E.quest_desc: ["美术上的三原色混合在一起是黑色，那能不能通过&e混合三种水晶&r来获得新的水晶呢？"]
+	quest.1D978A29B3259D5E.title: "再次升级"
+	quest.1D9A6779D1D95FAA.quest_desc: ["使用&b强力胶&r的时候，可以&a按住Ctrl使用滚轮&r来&e调整选区大小&r"]
+	quest.1D9F96BE55FD6F5C.quest_desc: [
+		"单种水晶碎片制作的七彩基座功能有限，为什么不用三种水晶碎片来升级一下呢？"
+		"&7（搭建完整结构才能解锁后续配方）"
+	]
+	quest.1D9F96BE55FD6F5C.title: "是时候升级一下了"
+	quest.1DA949F07B9E2B71.quest_desc: ["&b魔源中转器&r、&b魔源中转器：存放型&r和&b魔源中转器：收集型&r的&e魔源上限&r都变为10000"]
+	quest.1DA949F07B9E2B71.title: "魔源中转器"
+	quest.1E446CD604AEE494.quest_desc: [
+		"&b黑洞箱&r可以吸取&6以自身为中心23x23x23范围内的物品和经验&r"
+		""
+		"&e支持过滤&r，可以用&b命名牌&r来过滤tag&7（加!可反选）"
+		"安装&b经验宝石&r可以&e吸取经验"
+	]
+	quest.1E446CD604AEE494.quest_subtitle: "!?真空箱子?!"
+	quest.1E94B41659AA3D6F.quest_desc: [
+		"十分建议通过&6铁砧抢夺&r&e女巫&r来获得&e红石粉&r等材料"
+		"女巫需要堆叠&e14只左右&r才能保证产量足够"
+		"&7（记得给女巫命名，不然女巫会消失）&r"
+	]
+	quest.1E94B41659AA3D6F.title: "第四类永动机"
+	quest.1F7A2AA64460CBBB.quest_desc: [
+		"&d机械动力：特性工程&r为各种机器添加了&e配方处理时间&r的显示"
+		"同时也&e修改了&r许多机器的配方处理时间，方便玩家进行配平"
+		"&7（可以在JEI中查看）&r"
+	]
+	quest.1F7A2AA64460CBBB.title: "配方处理时间"
+	quest.22025B12E7DDDB4B.quest_desc: [
+		"&b炽岩&r免疫铁砧的掉落伤害，并且下落的方块&e可以穿过其碰撞箱&r"
+		""
+		"&b炽岩&r进入水中19gt后会变成&e黑曜石形态&r"
+		""
+		"这个形态下需要它&6不在水里的时候砸它才能产生黑曜石"
+	]
+	quest.22025B12E7DDDB4B.title: "炽岩"
+	quest.22510AF4A2F3AF41.quest_desc: ["&b流体储罐、注液器&r可以用&e流体容器&r直接交互了"]
+	quest.22510AF4A2F3AF41.title: "更好的流体交互"
+	quest.227C7DFF8ED0D330.quest_desc: [
+		"当前阶段&c并没有什么好的批量合成的方式&r"
+		"建议使用原版的&b合成器&r来进行&a批量合成&r"
+	]
+	quest.22ECA20DF1049510.quest_desc: ["这种果子种出来也&c只能掉落一个&r，得想想&e其它的办法&r量产"]
+	quest.22ECA20DF1049510.quest_subtitle: "所以它们最开始从哪里来的？"
+	quest.22ECA20DF1049510.title: "魔法水果"
+	quest.238E6124102FE87A.title: "元素精华 完成！"
+	quest.239C2BF7A98E4CE4.quest_subtitle: "电↗眼↘逼→人↗"
+	quest.2436480A1639B679.quest_subtitle: "造纸术"
+	quest.24C36327EA823145.quest_subtitle: "天打雷劈"
+	quest.2746729863E50C60.title: "！？电电？！"
+	quest.29322A220F56F359.title: "现代农业 完成！"
+	quest.2958A9A8BB1489DD.quest_desc: ["大齿轮的合成是&e无序配方&r，可以用&b动力搅拌器&r搅拌出来"]
+	quest.2964218B718C53A8.quest_desc: [
+		"&b星宝石兽跑轮&r的&e应力影响量&r从x16变为x32"
+		"提高了&e最高转速&r，从24RPM变为64RPM"
+	]
+	quest.2964218B718C53A8.quest_subtitle: "你不是跑得很快吗"
+	quest.2964218B718C53A8.title: "跑起来吧，星宝石兽"
+	quest.2976470F12951FF9.title: "简单流体加工！"
+	quest.299938D6CEB5F7CF.quest_desc: [
+		"现在&e安山岩、闪长岩、花岗岩和凝灰岩&r也可以制作&6刷石机&r了"
+		"只需要在&e熔岩与水碰撞处&r的6个接触面之一放上对应的石头即可"
+		"{image:quest_enhance:textures/ftb/clipboard_1785901429069.png width:199 height:144 align:center fit:true}"
+		""
+		"&e优先级为上>下>南>北>西>东"
+		"&7（支持机械动力6.0新刷石机制）"
+	]
+	quest.299938D6CEB5F7CF.quest_subtitle: "终于有用了"
+	quest.299938D6CEB5F7CF.title: "量产安山岩"
+	quest.2A3357B2EB855B98.quest_desc: [
+		"水晶粉末是七彩基座工作时必不可少的催化剂，大部分配方会消耗水晶粉末"
+		"粉末可以通过&b粉碎魔符&r或者&b铁砧粉碎&r来获得，&e前者产率更高&r"
+		""
+		"你应该也注意到了，当你获得粉末的时候，你会发现世界里多了些&e之前没有见到过的资源"
+		"这就是&6光谱世界的渐进式解锁机制"
+		"光谱世界的配方也是&e随着进度来逐步解锁的"
+		"&c未解锁配方无法查看也无法使用"
+	]
+	quest.2A3357B2EB855B98.quest_subtitle: "什么东西解锁了？"
+	quest.2A3357B2EB855B98.title: "水晶粉末"
+	quest.2A4225B4370512D8.quest_desc: [
+		"打开&e法术书&r，选择&e法术样式&r，找到&bWololo之魔符&r，&a配置颜色&r"
+		""
+		"以下是颜色和对应的产物："
+		"&4红色&r->&c炸弹石榴&r"
+		"&1蓝色&r->&9霜木瓜&r"
+		"&5紫色&r->&d堡垒果&r"
+		"&2绿色&r->&a门多山竹&r"
+		"&e黄色&r->&e闪电菠萝&r"
+		""
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6A3C1BF7C5B49803\" } } ]"
+	]
+	quest.2A4225B4370512D8.quest_subtitle: "再怎么说这配方都有点离谱了"
+	quest.2A4225B4370512D8.title: "Wololo！染色！"
+	quest.2B0033EDF7C5B8E5.quest_desc: ["&b星宝石兽&r&e拾取物品&r和&e寻找物品&r的冷却分别变为5gt与15gt"]
+	quest.2B0033EDF7C5B8E5.title: "星宝石兽护符"
+	quest.2CA494DF6B2CC150.quest_desc: ["除了紫水晶外，还存在黄水晶和托帕石两种水晶，地表、地下都有可能生成"]
+	quest.2CA494DF6B2CC150.quest_subtitle: "还有高手？"
+	quest.2CD176392654CC71.quest_desc: ["&e干海带&r是制作各种元件的重要原料，本章节主要用于生产&b传送带&r和&b安山漏斗&r"]
+	quest.2D054F0C6ACCD11B.quest_desc: [
+		"&b货物蛙港&r可以&e切换红石控制的模式&r"
+		"&e连接长度&r从5格增加到12格"
+	]
+	quest.2D054F0C6ACCD11B.title: "货物蛙港"
+	quest.3060868EC927C45F.quest_desc: ["可以把&e纸板&r放到&b压缩抽屉&r里，这样就可以自动转化为&e纸板块&r了"]
+	quest.3060868EC927C45F.quest_subtitle: "打包带走"
+	quest.3121F7CFDB9F6C5C.quest_desc: [
+		"&b跨座兽&r每40gt会丢出1个&b跨座蝌蚪&r，&e最多同时存在3个跨座蝌蚪&r"
+		""
+		"当存在3个&b跨座蝌蚪&r后，再次丢出会让&e已有的3个跨座蝌蚪中最早被丢出的消失&r"
+		""
+		"跨座蝌蚪被铁砧砸死后，会将下方&e3x2x3(x y z)区域&r内的&6下界岩中的一个转化为跨座蝌蚪残骸&r"
+		""
+		"&7（扫描顺序和优先级为上->下 > 东->西 > 北->南）&r"
+	]
+	quest.3121F7CFDB9F6C5C.title: "跨座兽"
+	quest.31B85CCA41807076.quest_desc: [
+		"&b火山魔源通道&r可以&e通过燃烧物品产生魔源&r"
 		"工作周期为20gt"
 		"&6并累积进度,在随机刻触发或消耗物品的时候转化下方3x3方块&7（优先级：西>北>东>南）"
 		""
@@ -102,141 +307,19 @@
 		"&e火之精华&r： "
 		"s = 2500， p = 2"
 	]
-	quest.0A607FD0C954AC89.quest_subtitle: "让无生命的物体开开智"
-	quest.0B7B2EF79E473657.quest_desc: ["&b安山漏斗&r可以&65gt输出1次物品&r，单个&b安山漏斗&r即可满足单个&b机械手&r的输入需求"]
-	quest.0B7B2EF79E473657.title: "好快的漏斗"
-	quest.0CD7119D43A5DB42.quest_desc: [
-		"&e魔源宝石&r和&e魔源石&r是魔法线的基本材料，后续合成会大量用到"
-		"魔源宝石可以通过&b粉碎之魔符&r粉碎&e水晶块&r获得&7（不是磨制水晶块）&r"
-		"而魔源石可以用&e石头和魔源宝石&r在&b七彩基座&r上合成"
-	]
-	quest.0CD7119D43A5DB42.title: "基本材料"
-	quest.0D0D6FC46178465D.quest_desc: [
-		"跑来跑去太累了...造机器爬上爬下也很麻烦，不如做个&b喷气背包&r吧"
-		"经过改良，喷气背包的容量和充气速度都是原来的&e10倍&r，便宜好用"
-	]
-	quest.0D2BC3E40E34ED0F.quest_desc: [
-		"紫水晶碎片是魔法的基础，收集一些吧"
-		"紫水晶也可以制作工具，自带附魔、耐久较高"
-	]
-	quest.0D44C03DF72C94C3.title: "绘彩物品节点"
-	quest.0E763CBABF6AF58B.quest_desc: [
-		"&b绘彩网络&r是&d魔法线&r的另一种物流方式，&e支持短距离的无线运输&r"
-		""
-		"&b绘彩节点&r可以被&b画笔&r染色，&e同色的绘彩节点才能相互连接"
-	]
-	quest.0E763CBABF6AF58B.quest_subtitle: "物联网"
-	quest.0E763CBABF6AF58B.title: "绘彩网络"
-	quest.0F22198E4ED3E28B.quest_subtitle: "奴役星宝石兽是可耻的！"
-	quest.0F51DA3ADABDFEF6.quest_desc: [
-		"&e树脂&r经过&b烘烤&r后，就变成了富有弹性的&e橡胶&r，是制作传送带的好原料"
-		"&7（是烟熏配方，不是冶炼！）"
-	]
-	quest.0FCC72B73099613A.quest_subtitle: "我去，reach！"
-	quest.1044B5A5D4E02FBC.title: "纯粹之色 完成！"
-	quest.10A56D7B4EE03F22.title: "起重机"
-	quest.122F631B4B3489B6.quest_desc: [
-		"水晶是可以再生的，但是其生长速度出奇地慢"
-		"也许有什么手段可以加速生长？"
-	]
-	quest.12CFCA114A05E628.quest_desc: [
-		"彩色树上收获下来的是这种带有魔法的颜料，&e比原版的染料更加高效、纯粹"
-		""
-		"用&e颜料&r制作彩色树苗&6原料利用率更高"
-	]
-	quest.12CFCA114A05E628.quest_subtitle: "怎么你也少了5种颜色"
-	quest.12CFCA114A05E628.title: "魔法颜料"
-	quest.13599C33C86372CE.title: "绘彩流体节点"
-	quest.17EAD2B881581EC8.quest_desc: ["&b板条箱&r可以自由调节容量，在前期没有黄铜科技的时候可以&e用于限制输出数量&r"]
-	quest.19FB78E84BC02171.quest_desc: ["&c请一定保证你的地板不是什么自然方块（比如泥土、草方块、雪块），不然出意外了后果自负&r"]
-	quest.19FB78E84BC02171.quest_subtitle: "风险很高的样子"
-	quest.19FB78E84BC02171.title: "完美化合物？"
-	quest.1A24080259DB3FC9.quest_subtitle: "想按多久按多久"
-	quest.1AFE35E67823BF42.quest_subtitle: "不建议在家里使用"
-	quest.1B17C842506F76B4.quest_desc: [
-		"&b搅拌器&r在这里显得&c有些低效了&r"
-		"可以使用原版的&b合成器&r来合成&e大小齿轮&r"
-	]
-	quest.1BF102DE45FCC1DF.quest_desc: ["&b树脂块&r可以捕捉&e中小型的生物，包括敌对生物，但是捕捉敌对生物需要使用虚弱药水"]
-	quest.1BF102DE45FCC1DF.quest_subtitle: "精灵球？"
-	quest.1D978A29B3259D5E.quest_desc: ["美术上的三原色混合在一起是黑色，那能不能通过&e混合三种水晶&r来获得新的水晶呢？"]
-	quest.1D978A29B3259D5E.title: "再次升级"
-	quest.1D9F96BE55FD6F5C.quest_desc: [
-		"单种水晶碎片制作的七彩基座功能有限，为什么不用三种水晶碎片来升级一下呢？"
-		"&7（搭建完整结构才能解锁后续配方）"
-	]
-	quest.1D9F96BE55FD6F5C.title: "是时候升级一下了"
-	quest.1E446CD604AEE494.quest_desc: [
-		"&b黑洞箱&r可以吸取&6以自身为中心23x23x23范围内的物品和经验&r"
-		""
-		"&e支持过滤&r，可以用&b命名牌&r来过滤tag&7（加!可反选）"
-		"安装&b经验宝石&r可以&e吸取经验"
-	]
-	quest.1E446CD604AEE494.quest_subtitle: "!?真空箱子?!"
-	quest.1E94B41659AA3D6F.quest_desc: [
-		"十分建议通过&6铁砧抢夺&r&e女巫&r来获得&e红石粉&r等材料"
-		"女巫需要堆叠&e14只左右&r才能保证产量足够"
-		"&7（记得给女巫命名，不然女巫会消失）&r"
-	]
-	quest.1E94B41659AA3D6F.title: "第四类永动机"
-	quest.227C7DFF8ED0D330.quest_desc: [
-		"当前阶段&c并没有什么好的批量合成的方式&r"
-		"建议使用原版的&b合成器&r来进行&a批量合成&r"
-	]
-	quest.22ECA20DF1049510.quest_desc: ["这种果子种出来也&c只能掉落一个&r，得想想&e其它的办法&r量产"]
-	quest.22ECA20DF1049510.quest_subtitle: "所以它们最开始从哪里来的？"
-	quest.22ECA20DF1049510.title: "魔法水果"
-	quest.238E6124102FE87A.title: "元素精华 完成！"
-	quest.239C2BF7A98E4CE4.quest_subtitle: "电↗眼↘逼→人↗"
-	quest.2436480A1639B679.quest_subtitle: "造纸术"
-	quest.24C36327EA823145.quest_subtitle: "天打雷劈"
-	quest.29322A220F56F359.title: "现代农业 完成！"
-	quest.2958A9A8BB1489DD.quest_desc: ["大齿轮的合成是&e无序配方&r，可以用&b动力搅拌器&r搅拌出来"]
-	quest.299938D6CEB5F7CF.quest_desc: [
-		"现在&e安山岩、闪长岩、花岗岩和凝灰岩&r也可以制作&a刷石机&r了"
-		"只需要在&e熔岩与水碰撞处&r的6个接触面之一放上对应的石头即可"
-		"{image:quest_enhance:textures/ftb/clipboard_1785901429069.png width:199 height:144 align:center fit:true}"
-		""
-		"&e优先级为上>下>南>北>西>东"
-		"&7（支持机械动力6.0新刷石机制）"
-	]
-	quest.299938D6CEB5F7CF.quest_subtitle: "终于有用了"
-	quest.299938D6CEB5F7CF.title: "量产安山岩"
-	quest.2A3357B2EB855B98.quest_desc: [
-		"水晶粉末是七彩基座工作时必不可少的催化剂，大部分配方会消耗水晶粉末"
-		"粉末可以通过&b粉碎魔符&r或者&b铁砧粉碎&r来获得，&e前者产率更高&r"
-		""
-		"你应该也注意到了，当你获得粉末的时候，你会发现世界里多了些&e之前没有见到过的资源"
-		"这就是&6光谱世界的渐进式解锁机制"
-		"光谱世界的配方也是&e随着进度来逐步解锁的"
-		"&c未解锁配方无法查看也无法使用"
-	]
-	quest.2A3357B2EB855B98.quest_subtitle: "什么东西解锁了？"
-	quest.2A3357B2EB855B98.title: "水晶粉末"
-	quest.2A4225B4370512D8.quest_desc: [
-		"打开&e法术书&r，选择&e法术样式&r，找到&bWololo魔符&r，&a配置颜色&r"
-		"&7需要搭配射线魔符或者滞留魔符才能对掉落物生效"
-		""
-		"以下是颜色和对应的产物："
-		"&4红色&r->&c炸弹石榴&r"
-		"&1蓝色&r->&9霜木瓜&r"
-		"&5紫色&r->&d堡垒果&r"
-		"&2绿色&r->&a门多山竹&r"
-		"&e黄色&r->&e闪电菠萝&r"
-	]
-	quest.2A4225B4370512D8.quest_subtitle: "再怎么说这配方都有点离谱了"
-	quest.2A4225B4370512D8.title: "Wololo！染色！"
-	quest.2CA494DF6B2CC150.quest_desc: ["除了紫水晶外，还存在黄水晶和托帕石两种水晶，地表、地下都有可能生成"]
-	quest.2CA494DF6B2CC150.quest_subtitle: "还有高手？"
-	quest.2CD176392654CC71.quest_desc: ["&e干海带&r是制作各种元件的重要原料，本章节主要用于生产&b传送带&r和&b安山漏斗&r"]
-	quest.3060868EC927C45F.quest_desc: ["可以把&e纸板&r放到&b压缩抽屉&r里，这样就可以自动转化为&e纸板块&r了"]
-	quest.3060868EC927C45F.quest_subtitle: "打包带走"
+	quest.31B85CCA41807076.title: "火山魔源通道"
 	quest.32595D717E66D50D.quest_subtitle: "神奇动物在哪里？"
+	quest.33500F642F586416.quest_desc: [
+		"&e任意生长阶段&r的魔法水果&c只会掉落一个果子&r"
+		"&c收获之魔符对其无能为力&r"
+	]
+	quest.33500F642F586416.title: "无法再生的魔法水果"
 	quest.33C0C5C5B5ADB815.quest_desc: [
 		"&e玄武岩三角洲&r的&b跨座兽&r是一种&c非常烦人的存在&r"
 		""
 		"&6被铁砧砸死的跨座蝌蚪可以将下方3x2x3区域的下界岩和下界尘转化为&e跨座蝌蚪残骸&r"
-		"&7（1次转化1个，优先级为上>下，南>北>东>西）"
+		""
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3121F7CFDB9F6C5C\" } } ]"
 		""
 		"&e跨座蝌蚪残骸&r上方放上&b炽热水晶&r，再用铁砧加工一下，就可以产生&e绯红矿石&r！"
 		"&7（绯红矿石也可以在下界自然生成）"
@@ -257,20 +340,57 @@
 	]
 	quest.34933348806255ED.quest_subtitle: "这是液晶吗？"
 	quest.34BE0346A1611946.quest_subtitle: "指哪打哪"
+	quest.350147C13CFC4E29.quest_desc: [
+		"&b喷气背包&r的&e容量&r从900提升到9000"
+		"每级&e扩容附魔&r增加的容量从300提升到3000"
+		"&e充气速度&r变为原来的10倍"
+	]
+	quest.350147C13CFC4E29.title: "超大杯喷气背包"
 	quest.35934A8655A221BD.quest_desc: [
 		"在这里用上你的第一个&b冲击桩&r来量产&e铜矿&r吧！"
 		""
-		"&b矿物涌泉&r可以产生&e金属矿物、熔岩和火山灰&r，&6每4gt工作一次&r"
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"517829EDDA31FFA4\" } } ]"
 	]
+	quest.3633BE20DCEC7584.quest_desc: ["&b安山隧道&r分流&e无延迟&r，而&b黄铜隧道&r&e需要1gt的时间&r进行分流"]
 	quest.3633BE20DCEC7584.title: "安山/黄铜隧道"
+	quest.364663FDAA81BEBA.quest_desc: ["&b溜槽&r、&b磁性溜槽&r和&b物品分配器&r的&e工作间隔&r由8gt变为5gt"]
+	quest.364663FDAA81BEBA.title: "更快的物流元件"
+	quest.3683E4EA336FD602.title: "初级物流毕业！"
 	quest.3784131E3E630D49.quest_desc: ["在启蒙仪式&e激活前&r，&b投入书与笔&r后激活即可获得"]
 	quest.3784131E3E630D49.quest_subtitle: "超级仓管"
+	quest.38834F19A5338B40.quest_desc: [
+		"&b紫晶傀儡&r改动很大："
+		""
+		"放置物品持续时间：5gt"
+		""
+		"扫描冷却：5gt"
+		""
+		"收获冷却：50gt"
+		"收获持续时间：50gt"
+		"收获间隔：5gt"
+		""
+		"拾取冷却：20gt"
+		"拾取持续时间：5gt"
+		""
+		"转化冷却：5000gt"
+		"转化持续时间：100gt"
+		""
+		"催生冷却：20gt"
+		"催生持续时间：0gt"
+		"催生数：5次"
+	]
+	quest.38834F19A5338B40.title: "紫晶傀儡护符"
+	quest.3A440FDBEECFC709.quest_desc: ["&b蓝图加农炮&r的&e发射间隔&r从10gt改为1gt"]
+	quest.3A440FDBEECFC709.title: "高速蓝图加农炮"
 	quest.3AE197F566F36683.quest_desc: [
 		"&b蚀解微生物&r的机制类似&b褪解微生物"
 		"&c但是可以感染大部分方块&r"
-		"蚀解微生物&e存在age标签，初始值为0，最高为15，15后就不会扩散了"
 		""
 		"&b蚀解微生物&r喜爱&e黑曜石&r和&e哭泣的黑曜石&r，&6后者可以产生更多坚新石&r"
+		""
+		"[ { \"text\": \"微生物机制\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6B3B541529E18003\" } } ]"
+		""
+		"[ { \"text\": \"蚀解微生物详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6830E17F5FF85A95\" } } ]"
 	]
 	quest.3AE197F566F36683.title: "蚀解实验"
 	quest.3B251CB58CC137DE.quest_desc: [
@@ -282,11 +402,8 @@
 	quest.3BB358D7C8F0532D.quest_subtitle: "开了就是开了？"
 	quest.3BF1C6C79BACA9CC.quest_desc: [
 		"&b农艺魔源通道&r可以在&e周围有植物生长时产生魔源&r"
-		"普通作物：+20"
-		"魔法作物：+45"
-		"树苗：+50"
-		"至高木树苗：+100"
-		"&7（骨粉、生长魔符造成的生长无法产生魔源）"
+		""
+		"[ { \"text\": \"详细介绍\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"69B9588F540C355C\" } } ]"
 	]
 	quest.3C98998953C1C30A.quest_desc: [
 		"&c需要强调的是，这是一个硬核向的科技包&r"
@@ -297,17 +414,19 @@
 	]
 	quest.3C98998953C1C30A.quest_subtitle: "一口吃不成大胖子"
 	quest.3C98998953C1C30A.title: "关于整合包的门槛"
+	quest.3CB59A17CE928C3F.quest_desc: ["&b魔源中转器：分流型&r和&b魔源中转器：折跃型&r的&e魔源上限&r变为25000"]
+	quest.3CB59A17CE928C3F.title: "分流型与折跃型"
 	quest.3DFCF25B31E88B9F.quest_desc: ["务必多翻JEI，也许你可以找到&e更优秀的替代配方，或其它更方便的配方&r！"]
+	quest.3E2B7E564F3F8751.quest_desc: ["&b动力锯&r可以接受来&b仓储管理员&r的配方了"]
+	quest.3E2B7E564F3F8751.title: "智能动力锯"
 	quest.3F5872DF835039F5.quest_desc: ["&b粉碎之魔符&r可以看作是魔法线精细化的粉碎，&e拥有更高的产出率和一些特殊配方"]
 	quest.3F5872DF835039F5.title: "精细化粉碎"
 	quest.3F6B0DE5864C96C9.quest_desc: [
-		"&b褪解微生物&r可以转化带有&e下列标签之一&r的作物方块"
-		"#spectrum:decay/fading_special_conversions"
-		"#spectrum:decay/fading_conversions"
+		"&b褪解微生物&r可以转化作物方块"
 		""
-		"&e前者掉落的植本质更多，后者则只会掉落一个"
+		"[ { \"text\": \"微生物机制\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6B3B541529E18003\" } } ]"
 		""
-		"当褪解微生物&e周边有方块被放置或破坏的时候&r，它会在&e10gt&r后尝试转化周边的方块"
+		"[ { \"text\": \"褪解之瓶详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A9023835804A3CE\" } } ]"
 	]
 	quest.3F6B0DE5864C96C9.title: "人造生命的诞生"
 	quest.40A6A23ECCD49D95.quest_desc: [
@@ -321,10 +440,7 @@
 	quest.4238F72FCB243CC1.quest_desc: ["原木通过&b冲压&r或者&b铁砧粉碎&r可以获得&e树脂和木质纤维&r"]
 	quest.4238F72FCB243CC1.quest_subtitle: "好像上一章就该做树场了..."
 	quest.4238F72FCB243CC1.title: "原木浑身都是宝"
-	quest.44183795B328B39C.quest_desc: [
-		"扳手&a右键&r可以锁住抽屉，&a再次右键&r解锁抽屉"
-		"放在副手，&e放下的抽屉默认上锁"
-	]
+	quest.44183795B328B39C.quest_desc: [""]
 	quest.44183795B328B39C.quest_subtitle: "做东西前先看看任务有没有送"
 	quest.443C49B551AA6BEC.quest_desc: ["用&b动力搅拌器&r搅拌，&e原料利用率&r更高哦"]
 	quest.44D8620D8289DB2D.quest_desc: [
@@ -336,13 +452,17 @@
 	]
 	quest.44D8620D8289DB2D.quest_subtitle: "老大我们这样真的可以拉到新人吗"
 	quest.44D8620D8289DB2D.title: "欢迎来到机械动力：特性工程！"
+	quest.464FC9CFDD8F88CA.quest_desc: ["&b粉碎之魔符&r变为&e1级魔符&r"]
+	quest.464FC9CFDD8F88CA.title: "粉碎之魔符"
 	quest.47E68A49C36A7AA3.title: "开垦与收割"
+	quest.47F73B682FC6AFC1.quest_desc: ["&b闪电之魔符&r变为&e2级魔符&r"]
+	quest.47F73B682FC6AFC1.title: "闪电之魔符"
 	quest.486C7F82AAD86015.title: "至高树苗"
 	quest.4B1EC6BB72C4DE14.quest_desc: [
 		"&e原版&r和&e机械动力刷铁机&r的&c效率实在是太低了&r，有没有什么更快更好的刷铁机？"
 		""
 		"有的兄弟有的"
-		"我们可以用&e铁砧工艺&r的&9铁砧抢夺机制&r来制作刷铁机"
+		"我们可以用&e铁砧工艺&r的&6铁砧抢夺机制&r来制作刷铁机"
 		""
 		"当一个生物受到铁砧伤害的时："
 		"如果伤害大于生命值上限的40%，会掉落1倍的掉落物"
@@ -354,7 +474,7 @@
 		""
 		"&e原版铁砧&r下落高度+1，伤害+2，最高40点"
 		"1个铁锭可以恢复铁傀儡25点血量"
-		"&7可用开裂的铁砧省材料&r"
+		"&7（可用开裂的铁砧省材料）&r"
 	]
 	quest.4B1EC6BB72C4DE14.quest_subtitle: "左脚踩右脚升天"
 	quest.4B1EC6BB72C4DE14.title: "新时代刷铁机"
@@ -363,27 +483,38 @@
 	quest.4CBF552AC0CACA3D.quest_desc: ["在&e法术书&r里编辑好法术后，&a右键&r&9法术炮塔&r，即可将法术抄写到炮台上"]
 	quest.4CBF552AC0CACA3D.quest_subtitle: "这是个魔法模组，对吧？"
 	quest.4CBF552AC0CACA3D.title: "利用炮塔自动化"
+	quest.4CFB0DCAB13A1B44.quest_desc: ["&b充气魔盒&r的&e充气数量上限&r从1变为8"]
+	quest.4CFB0DCAB13A1B44.title: "充气魔盒"
 	quest.5030C2CA7AC29839.quest_subtitle: "地狱直通车"
 	quest.50622CFB46EF419C.quest_desc: [
 		"&ehao888myt"
 		"策划、宣发、代码、测试"
-		"&7https://space.bilibili.com/470556979"
+		"[ { \"text\": \"B站主页\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://space.bilibili.com/470556979\" } } ]"
 		""
 		"&eVechni_Metel"
 		"策划、代码"
-		"&7https://space.bilibili.com/499680467"
+		"[ { \"text\": \"B站主页\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://space.bilibili.com/499680467\" } } ]"
 		""
 		"&eFishAwww"
 		"美术"
-		"&7https://space.bilibili.com/171241677"
+		"[ { \"text\": \"B站主页\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://space.bilibili.com/171241677\" } } ]"
 	]
 	quest.50622CFB46EF419C.quest_subtitle: "人多力量大"
 	quest.50622CFB46EF419C.title: "开发组成员"
 	quest.50B98E60A85CAF88.quest_subtitle: "天气之子"
+	quest.50EB3D20E4709F44.quest_desc: ["&b投掷之魔符&r现在&e不会消耗魔源了&r"]
+	quest.50EB3D20E4709F44.title: "投掷之魔符"
+	quest.517829EDDA31FFA4.quest_desc: ["&b矿物涌泉&r的&e生产间隔&r从20gt变为4gt"]
 	quest.517829EDDA31FFA4.title: "矿物涌泉"
 	quest.53327EB8D9D8497F.quest_desc: ["灌注室的合成&e不消耗基座上的物品&r，所以可以只用一份材料合成无数的精华"]
+	quest.54A43110DB6B4535.quest_desc: ["该整合包&b雪傀儡&r的&e射击精度&r非常高，基本上可以做到&e百发百中&r"]
+	quest.54A43110DB6B4535.title: "雪傀儡"
 	quest.558B6C7D8DE79911.quest_subtitle: "并不是很完美..."
 	quest.558B6C7D8DE79911.title: "完美造物 完成！"
+	quest.56F54CFE2C41D7FF.quest_desc: ["用&b扳手&r对着机械动力机器的过滤槽&a长按右键&r，可以使用你的&eJEI书签&r来设置过滤"]
+	quest.56F54CFE2C41D7FF.title: "快速设置过滤"
+	quest.57C1685315DF9F5F.quest_desc: ["催熟模式下&b电感灯&r的&e催熟冷却&r变为20gt"]
+	quest.57C1685315DF9F5F.title: "电感灯"
 	quest.5880B775B9FCB197.quest_desc: ["新生魔艺的怪物有时候挺难找的，这个时候就可以请出荒野之板手动生成来刷取材料了"]
 	quest.59895E19A96B961D.quest_desc: [
 		"至高木是新生魔艺中相当重要的材料，一共五种：&d恼人&r、&c烈焰&r、&a繁茂&r、&9奔流&r、&e闪耀&r"
@@ -400,6 +531,23 @@
 	quest.5C0D9EC86060936C.title: "魔法工作台"
 	quest.5C88E6731536C9D3.quest_desc: ["小齿轮的合成是&e无序配方&r，可以用&b动力搅拌器&r搅拌出来"]
 	quest.5D34B9FBA1E61A16.title: "简单加工"
+	quest.5FAD606E20E118AD.quest_desc: [
+		"&b扳手&r&a右键&r可以锁住抽屉，&a再次右键&r解锁抽屉"
+		"放在副手则可以放置上锁的抽屉"
+	]
+	quest.5FAD606E20E118AD.title: "是扳手也是钥匙"
+	quest.622A5D9C3BB65362.quest_desc: [
+		"&b流体魔源通道&r的&e最大魔力存储量&r变为20000"
+		"&e传输速率&r变为10000"
+	]
+	quest.622A5D9C3BB65362.title: "流体魔源通道"
+	quest.62507B3AB28E1BFC.title: "智能化时代！"
+	quest.6289D1D87DE8E721.quest_desc: [
+		"&b重力之魔符&r也可以&e转化实体方块&r了&7（比如箱子）&r"
+		""
+		"而像&b发射之魔符&r、&b击退之魔符&r等魔符也支持转化"
+	]
+	quest.6289D1D87DE8E721.title: "重力之魔符"
 	quest.62E386A9D25C22ED.quest_desc: ["水晶碎片是魔法的基石，有足够多的碎片才能好好发展魔法"]
 	quest.62E386A9D25C22ED.title: "量产水晶碎片"
 	quest.636CDC03AA962BC3.quest_desc: [
@@ -407,6 +555,11 @@
 		"配方处理时间为100gt"
 	]
 	quest.636CDC03AA962BC3.quest_subtitle: "不只是附魔"
+	quest.639C1E135F8299D2.quest_desc: [
+		"&b方块破坏器&r可以将破坏的物品放入&e背面的容器中&r"
+		"如果容器已满或没有容器，则&e物品会掉在原地&r"
+	]
+	quest.639C1E135F8299D2.title: "方块破坏器"
 	quest.63C9104553539110.quest_desc: [
 		"机械动力原版的砂纸&c实在是太易耗了&r..."
 		"你可以用&b砂带磨床&r或者&b喷砂&r来处理&e玫瑰石英&r"
@@ -417,6 +570,11 @@
 	]
 	quest.64312F5DEA233569.title: "关于进度同步"
 	quest.643FA80CBF18BC07.quest_subtitle: "毁灭亦是新生"
+	quest.644A0F02FDC0931D.quest_desc: [
+		"&b机械手&r现在可以&e立刻排出&r多余的物品，而不是停下20gt后才能排出"
+		"与世界的&e交互间隔&r变为了5gt"
+	]
+	quest.644A0F02FDC0931D.title: "机械手"
 	quest.6480200C91336C1A.quest_desc: [
 		"&b知识宝石&r可以存储经验"
 		"&a右键取出&r，&aShift+右键存入"
@@ -433,23 +591,105 @@
 	quest.667728071B9FE72E.quest_desc: ["&b石青&r是一种可以激发颜料魔力的矿石，也可以通过&e青色混合物&r来合成"]
 	quest.667728071B9FE72E.quest_subtitle: "地底深处传来声响"
 	quest.6823412C14646D27.quest_subtitle: "生物锅炉"
+	quest.6830E17F5FF85A95.quest_desc: [
+		"&b蚀解微生物&r可以转化带有&e下列标签之一&r的方块"
+		"#spectrum:decay/failing_special_conversions"
+		"#spectrum:decay/failing_conversions"
+		""
+		"比如哭泣的黑曜石和黑曜石，&e前者掉落的坚新石更多，后者则只会掉落一个"
+		""
+		"但与&b褪解微生物&r不同的是，&c蚀解微生物可以感染大部分方块&r"
+		""
+		"蚀解微生物&e存在age标签&r，初始值为0，最高为15，15后就不会扩散了"
+	]
+	quest.6830E17F5FF85A95.title: "蚀解之瓶"
 	quest.697B347F2AA42189.quest_desc: [
 		"在没有&b黄铜隧道&r和&b黄铜漏斗&r的情况下配平产线确实有些坐牢，&e所以这里提供了一些来渡过前期"
 		"&7（前期在没有黄铜科技的情况下确实可以配平，想挑战自己可以试试）"
 	]
 	quest.697B347F2AA42189.quest_subtitle: "这是计划的一部分（"
 	quest.697B347F2AA42189.title: "没有黄铜的日子真难熬"
+	quest.69B9588F540C355C.quest_desc: [
+		"&b农艺魔源通道&r可以在&e周围有植物生长时产生魔源&r"
+		"普通作物：+20"
+		"魔法作物：+45"
+		"树苗：+50"
+		"至高木树苗：+100"
+		"&7（骨粉、生长魔符造成的生长无法产生魔源）"
+	]
+	quest.69B9588F540C355C.title: "农艺魔源通道"
+	quest.6A3C1BF7C5B49803.quest_desc: [
+		"&bWololo之魔符&r可以&e给魔源浆果染色&r"
+		"&7（需搭配射线魔符或滞留魔符才能对掉落物生效）"
+		""
+		"以下是颜色和对应的产物："
+		"&4红色&r->&c炸弹石榴&r"
+		"&1蓝色&r->&9霜木瓜&r"
+		"&5紫色&r->&d堡垒果&r"
+		"&2绿色&r->&a门多山竹&r"
+		"&e黄色&r->&e闪电菠萝&r"
+	]
+	quest.6A3C1BF7C5B49803.title: "Wololo之魔符"
+	quest.6B3B541529E18003.quest_desc: ["当微生物&e周边有NC更新的时候&r&7（例如方块放置/破坏）&r，它会在&e10gt&r后尝试转化周边的方块"]
+	quest.6B3B541529E18003.title: "微生物蔓延"
+	quest.6F83624E8C356815.quest_desc: [
+		"&b催熟机&r转速与&e催熟次数&r的关系如下："
+		"低速：10次    中速：15次"
+		"高速：20次    满速：30次"
+	]
+	quest.6F83624E8C356815.title: "催熟机"
+	quest.6F9BFDECFB1A70AA.quest_desc: ["&b安山漏斗&r和&b黄铜漏斗&r现在都是&e每5gt输出一次物品&r"]
 	quest.6F9BFDECFB1A70AA.title: "黄铜/安山漏斗"
-	quest.71ECE3E5F68C98BA.quest_desc: ["&b褪解微生物&r更喜欢消化&e这种树的树叶&r，&6可以产生更多的植本质"]
+	quest.6FEDF161386311E7.quest_desc: [
+		"&m&7传统的水碰岩浆已经被先进的生物制黑曜石取代了&r"
+		""
+		"&b炽岩&r进入水中可以变成&e黑曜石形态&r"
+		""
+		"该形态下的&b炽岩&r&e不在水中&r，可以&6被铁砧砸出黑曜石&r"
+		""
+		"[ { \"text\": \"详细信息\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"22025B12E7DDDB4B\" } } ]"
+	]
+	quest.71ECE3E5F68C98BA.quest_desc: [
+		"&b褪解微生物&r更喜欢消化&e这种树的树叶&r，&6可以产生更多的植本质"
+		"&7（在之前的版本里，只能使用连锁+重力的组合来砍伐彩色树，但是现在可以直接用砍伐了）"
+	]
 	quest.71ECE3E5F68C98BA.quest_subtitle: "奇怪，怎么少了5种颜色"
 	quest.71ECE3E5F68C98BA.title: "五颜六色的树"
+	quest.71F308B51EA085FC.quest_desc: ["&b批量合成器&r和&b批量切割机&r的&e工作间隔&r变为5gt"]
+	quest.71F308B51EA085FC.title: "批量合成与切割"
 	quest.721704485A50C074.title: "最可爱的漏斗"
+	quest.7282ED707659A566.quest_desc: [
+		"&bNeofogre&r、&b羊驼砧&r和&b猪砧&r都可以&e被磁铁吸引&r"
+		"前两个现在&e不会变成动物了&r"
+		""
+		"并且&b羊驼砧&r只有在&b磁铁&r&e受到NC更新&r的时候才会吸起来，然后立刻落下去"
+	]
+	quest.7282ED707659A566.title: "部分铁砧修改"
 	quest.743E3A1B706E1BCE.quest_subtitle: "便宜货"
+	quest.746E6CE3DC7A286B.quest_desc: [
+		"&b毁蚀微生物&r可以转化带有&e下列标签之一&r的方块"
+		"#spectrum:decay/ruin_special_conversions"
+		"#spectrum:decay/ruin_conversions"
+		""
+		"基岩和坚固深板岩都可转换，&e会掉落多个基岩粉&r"
+		""
+		"&7（但注意，并没有方块有毁蚀微生物的special转换标签）&r"
+		""
+		"&c毁蚀微生物没有age标签的限制，可以无限扩散&r"
+	]
+	quest.746E6CE3DC7A286B.title: "毁蚀之瓶"
 	quest.764A5CC3B3951399.quest_desc: [
 		"为了提供更好的游玩体验，&e整合包魔改了很多模组的数值和机制&r，具体可以在&d改动一览&r里查看"
 		"&7（施工中）"
 	]
 	quest.764A5CC3B3951399.title: "关于各种改动"
+	quest.774683F45B5B2C43.quest_desc: ["&b魔源罐&r的&e魔源上限&r为100000"]
+	quest.774683F45B5B2C43.title: "魔源罐"
+	quest.77A9DED2C6743B3C.quest_desc: [
+		"&e树木肥料&r原先的实现&c非常暴力&r，会导致&c严重卡顿&r"
+		"优化后判定&6类似骨粉催熟&r，不能使树苗无视遮挡强制生长，但减少了很多卡顿"
+	]
+	quest.77A9DED2C6743B3C.title: "优化后的树木肥料"
 	quest.7808D50C186D1BC5.quest_desc: ["&e魔源浆果&r是制作魔法水果的优秀原料，可以利用&b星宝石兽&r来采摘"]
 	quest.7B2DBD960D2FB3D8.quest_desc: [
 		"&b融合圣坛&r可以进行&e有液体参与的配方&r"
@@ -463,6 +703,12 @@
 		"&7（生长之魔符可以一次催熟树木，效果类似树木肥料）"
 	]
 	quest.7BD08E4CD6DFAC3A.title: "至高木树场"
+	quest.7CD4EBF1315EC3F1.quest_desc: [
+		"&b传送带&r现在&e无需动力源&r，&a长按右键&r即可调整转速和方向"
+		"&e最大长度&r从20格提升到32格"
+		"其内的传动杆&e不影响&r其转速和方向，并且依旧&e可以传递应力&r"
+	]
+	quest.7CD4EBF1315EC3F1.title: "懒人传送带"
 	quest.7D94D60CA24E34D9.quest_desc: [
 		"该整合包主要采用&eFTB任务&r和&e思索（Ponder）&r来进行引导"
 		"如果遇到了不懂的新机制，或不知道如何使用的方块，可以在物品栏中对其&a按住[w]开始思索"
@@ -484,36 +730,84 @@
 	quest.7DEFD3268CBC3704.quest_desc: ["魔法线的内容主要由光谱世界和新生魔艺两个模组组成，前者偏重冒险与探索，后者偏重功能"]
 	quest.7DEFD3268CBC3704.title: "初来乍到"
 	task.066ED5DF02DE6C2B.title: "我明白了"
+	task.0710E5F3ED55C52E.title: "我明白了"
+	task.0A05C9073AA6F880.title: "我明白了"
+	task.0A604082A912E232.title: "我明白了"
 	task.0C13C1DF365BE711.title: "关于替代配方"
 	task.0EDBBFD567590214.title: "完成"
 	task.127D585D14CB1885.title: "Any #create_feature_engineering:fusion_shrines"
+	task.12CD9C2371136327.title: "我明白了"
+	task.134717C82F42857A.title: "我明白了"
 	task.149DAF87CF727370.title: "开局奖励"
 	task.18D844C4B0C633CE.title: "Any #minecraft:fishes"
+	task.1939F932313BA122.title: "我明白了"
 	task.19F01669E697409A.title: "关于物流改动"
 	task.1B425FBFE6E2D436.title: "我明白了"
 	task.2210E2F5FCEEC444.title: "Any #spectrum:pigments"
+	task.230A351785A63D39.title: "我明白了"
 	task.240327944F77DF0E.title: "我明白了"
 	task.257C2DECF90686F8.title: "Any #minecraft:logs"
 	task.2781450AE783F963.title: "Any #minecraft:anvil"
 	task.28EC68E48C0981E7.title: "我明白了"
+	task.2B9517E61934B13B.title: "我明白了"
+	task.2CE2D9D28CCA779D.title: "我明白了"
+	task.2F1D5904F4089780.title: "我明白了"
 	task.2F260141FE946753.title: "Any #spectrum:colored_saplings"
+	task.3087F35AF96F5CC8.title: "我明白了"
+	task.30C603335217AA78.title: "我明白了"
+	task.31DF25146F3434A8.title: "我明白了"
 	task.32466F4267E0076C.title: "Any #c:logs/archwood"
+	task.3275FFB7B35AE3E9.title: "我明白了"
 	task.32BBA0E054984AD7.title: "我明白了"
+	task.33A37012E8122C04.title: "我明白了"
+	task.344FCAF063AA2F0A.title: "我明白了"
+	task.36B78C9738AF855A.title: "我明白了"
 	task.37D944E107087CAC.title: "我明白了"
+	task.392292605D26882B.title: "我明白了"
+	task.3A15DB945340ED6A.title: "方便的强力胶"
 	task.3A2FA4E00EE34CDB.title: "我明白了"
 	task.3E3D5CC37F3CDDEF.title: "Any #spectrum:pedestals"
+	task.3EA036930902EDAF.title: "我明白了"
 	task.3EA36E1A5CA1578B.title: "Any #ars_nouveau:shady_wizard_fruits"
+	task.3F542ADC8F15EAD6.title: "我明白了"
 	task.3F71E39891E4D3F1.title: "我明白了"
+	task.4225BE4972570B92.title: "我明白了"
+	task.429F80F36DD394A4.title: "我明白了"
 	task.457C6FE4161C2BC4.title: "完成"
+	task.46292749E64ED6AE.title: "我明白了"
 	task.47B8B945EEF59F31.title: "完成"
 	task.4FAE3C2C2488BEBF.title: "我明白了"
+	task.4FE6416AFF356B0C.title: "我明白了"
+	task.50B3DD180B34EDBD.title: "我明白了"
+	task.5299A6A8F21D4C95.title: "我明白了"
 	task.57D5B0D219546DB2.title: "Any #c:logs/archwood"
+	task.58A63FCCA74DC0A3.title: "我明白了"
+	task.5AD2FB5EDBB007B8.title: "我明白了"
+	task.5C661805259A3EFA.title: "我明白了"
 	task.5CF78E4F52D7F530.title: "Any #create_feature_engineering:magic_saplings"
+	task.5D094228E4CAAA05.title: "我明白了"
 	task.5F0378DFB8D98679.title: "观察：紫水晶母岩"
+	task.5F3F55AC8B0FB212.title: "我明白了"
+	task.60B9B2E27CFBE4FD.title: "我明白了"
 	task.63CF71C6E6B87AF8.title: "Any #c:plates/copper"
+	task.6533770563ECD5CC.title: "我明白了"
+	task.67B6A9E5B7F9F5AB.title: "我明白了"
+	task.68599EBCB620B128.title: "我明白了"
+	task.69D5BD9FF6011412.title: "我明白了"
 	task.6B66F5C75903BEA6.title: "完成"
+	task.6C881C9E111AAB26.title: "我明白了"
+	task.6CF594C26E8973B9.title: "我明白了"
+	task.6E22E590BCD9CF3A.title: "我明白了"
+	task.6E52832236D2F2B3.title: "我明白了"
+	task.6E730DAAE54A9F5A.title: "我明白了"
+	task.6E915C6CD8AD7956.title: "我明白了"
+	task.6FA511487ACECD24.title: "我明白了"
 	task.6FCB9D0EAB22F367.title: "魔法入门"
+	task.7021CD3E73185AE5.title: "我明白了"
 	task.7298867EE298F7F9.title: "我明白了"
 	task.72C7945166DD86D9.title: "Any #minecraft:logs"
+	task.756AF14167A55FDD.title: "我明白了"
+	task.789B66F2542FB5FA.title: "我明白了"
+	task.7BD05A537C7B579B.title: "我明白了"
 	task.7E88AD09751DDA53.title: "我明白了"
 }
