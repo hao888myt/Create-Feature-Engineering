@@ -201,7 +201,7 @@ ResearchdEvents.registerResearches(event => {
 
     event.create("item_soverflow_chuteplitter")
         .translatableName("溢流溜槽")
-        .translatableDescription("解锁溢流溜槽的配方")
+        .translatableDescription("解锁溢流溜槽和反向溢流溜槽的配方")
         .icon("anvilcraft:overflow_chute")
         .method(consumePacks([
             [rp.conveying, 8, 100],
