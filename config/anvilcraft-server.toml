@@ -623,10 +623,6 @@ overworld_sky_mode = "VANILLA"
 	# Default: 128
 	# Range: 1 ~ 10000
 	resonator_durability_cost = 128
-	#Controls the maximum number of Anvil Railgun rounds that can be loaded
-	# Default: 16
-	# Range: 1 ~ 30
-	anvil_railgun_max_ammo = 16
 	#Controls the base cooldown of the Tesla Gun, shortened by Quick Charge (in ticks)
 	# Default: 80
 	# Range: 1 ~ 1200
