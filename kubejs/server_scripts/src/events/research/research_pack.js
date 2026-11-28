@@ -210,6 +210,20 @@ ResearchdEvents.registerResearches(event => {
         .effect(unlockRecipe("anvilcraft:item_splitter"))
         .parent("logistics")
 
+    event.create("item_soverflow_chuteplitter")
+        .translatableName("溢流溜槽")
+        .translatableDescription("解锁溢流溜槽的配方")
+        .icon("anvilcraft:overflow_chute")
+        .method(consumePacks([
+            [rp.conveying, 8, 100],
+            [rp.logistics, 8, 100]
+        ]))
+        .effect(unlockRecipes([
+            "anvilcraft:overflow_chute",
+            "anvilcraft_pigsplus:reverse_overflow_chute"
+        ]))
+        .parent("logistics")
+
     event.create("port_packger")
         .translatableName("进阶物流")
         .translatableDescription("解锁物流蛙港、打包机和理包机的配方")
