@@ -132,6 +132,17 @@ ResearchdEvents.registerResearches(event => {
         .effect(unlockRecipe("create:kjs/create_biotech_butter_cat_engine"))
         .parent("conveying")
 
+    event.create("power_belt_connector")
+        .translatableName("动力传送带")
+        .translatableDescription("生物动力")
+        .icon("create_biotech:power_belt_connector")
+        .method(consumePack(rp.conveying, 8, 100))
+        .effect(unlockRecipes([
+            "create_biotech:item_application/power_belt",
+            "create_biotech:item_application/power_belt_using_deployer"
+        ]))
+        .parent("conveying")
+
     event.create("logistics")
         .translatableName("物流研究包")
         .translatableDescription("用于研究物流系统")
