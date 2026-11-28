@@ -170,11 +170,13 @@
 	#午夜溶液伤害间隔
 	# Default: 20
 	# Range: > 1
-	midnight_solution_hurt_interval = 20
+	midnight_solution_hurt_interval = 10
 	#午夜溶液伤害倍率
 	# Default: 1.0
 	# Range: 0.0 ~ 3.4028234663852886E38
 	midnight_solution_damage_mult = 4.0
+	#方块破坏器是否将掉落物存入背面容器
+	block_breaker_insert_drops = true
 
 	[spectrum.idols]
 		#魔盒冷却时间
@@ -206,4 +208,4 @@
 	#炽岩产生黑曜石外壳所需世界
 	# Default: 300
 	# Range: > 0
-	laviathan_conversion_time = 19
+	laviathan_conversion_time = 18
