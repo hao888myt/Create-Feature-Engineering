@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
     let vintageimprovements = event.recipes.vintageimprovements
 
     let removes = [
-        "anvilcraft:fast_cooking/hardended_resin"
+        "anvilcraft:fast_cooking/hardened_resin"
     ].forEach(recipe => {
         event.remove(recipe)
     })
