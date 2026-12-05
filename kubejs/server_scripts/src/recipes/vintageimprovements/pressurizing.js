@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
         .processingTime(100)
 
     // 硬化树脂
-    vintageimprovements.pressurizing(Item.of("anvilcraft:hardend_resin", 4),
+    vintageimprovements.pressurizing(Item.of("anvilcraft:hardend_resin", 2),
         [
             Fluid.of("create_feature_engineering:petroleum_gas", 200),
             Item.of("anvilcraft:resin")
