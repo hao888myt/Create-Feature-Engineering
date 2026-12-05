@@ -37,10 +37,10 @@ ServerEvents.recipes(event => {
         .processingTime(100)
 
     // 煤炭
-    vintageimprovements.pressurizing(Item.of("minecraft:coal", 4),
+    vintageimprovements.pressurizing(Item.of("minecraft:coal", 3),
         [
-            Fluid.of("createdieselgenerators:crude_oil", 200),
-            Ingredient.of("#minecraft:logs")
+            Fluid.of("createdieselgenerators:crude_oil", 100),
+            Ingredient.of("#minecraft:logs", 2)
         ])
         .heated()
         .processingTime(100)
