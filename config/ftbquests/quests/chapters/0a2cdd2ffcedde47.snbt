@@ -249,5 +249,19 @@
 			x: 7.0d
 			y: 3.5d
 		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ars_nouveau:purple_archwood_sapling"
+			}
+			id: "7401AA7335DADFAF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1F75D2210757269E"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
 	]
 }

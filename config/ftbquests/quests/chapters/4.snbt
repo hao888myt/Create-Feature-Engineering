@@ -107,7 +107,7 @@
 										memories: { }
 									}
 									CanPickUpLoot: 0b
-									CitadelUpData: { }
+									CitadelData: { }
 									DeathTime: 0s
 									FallDistance: 0.0f
 									FallFlying: 0b
@@ -132,30 +132,24 @@
 									]
 									NeoForgeData: {
 										anvilcraft_resin_base_resentment: 7
-										create_biotech.previous_liquid_living_slime_vertical_speed: -0.0784000015258789d
-										create_biotech.was_touching_liquid_living_slime: 0b
 									}
 									OnGround: 1b
 									PersistenceRequired: 0b
 									PortalCooldown: 0
 									Pos: [
-										220.5d
+										235.5d
 										64.0d
-										118.5d
+										-39.5d
 									]
 									Rotation: [
-										89.677795f
+										-154.31613f
 										0.0f
 									]
 									StradpoleCount: 0
 									attributes: [
 										{
-											base: 0.30000001192092896d
-											id: "minecraft:generic.movement_speed"
-										}
-										{
 											base: 1.0d
-											id: "additionalentityattributes:generic.hitbox_width"
+											id: "additionalentityattributes:generic.height"
 										}
 										{
 											base: 1.0d
@@ -163,31 +157,35 @@
 										}
 										{
 											base: 1.0d
-											id: "additionalentityattributes:generic.height"
+											id: "additionalentityattributes:generic.width"
+										}
+										{
+											base: 32.0d
+											id: "minecraft:generic.follow_range"
+											modifiers: [{
+												amount: 0.03177075895625897d
+												id: "minecraft:random_spawn_bonus"
+												operation: "add_multiplied_base"
+											}]
 										}
 										{
 											base: 0.0d
 											id: "minecraft:generic.oxygen_bonus"
 										}
 										{
-											base: 32.0d
-											id: "minecraft:generic.follow_range"
-											modifiers: [{
-												amount: -0.06575958508480137d
-												id: "minecraft:random_spawn_bonus"
-												operation: "add_multiplied_base"
-											}]
-										}
-										{
-											base: 1.0d
-											id: "additionalentityattributes:generic.width"
-										}
-										{
 											base: 1.0d
 											id: "additionalentityattributes:generic.hitbox_scale"
 										}
+										{
+											base: 1.0d
+											id: "additionalentityattributes:generic.hitbox_width"
+										}
+										{
+											base: 0.30000001192092896d
+											id: "minecraft:generic.movement_speed"
+										}
 									]
-									id: "alexsmobsup:straddler"
+									id: "alexsmobs:straddler"
 									"neoforge:attachments": {
 										"spectrum:azure_dike": {
 											current_charges: 0.0f

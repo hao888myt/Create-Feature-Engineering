@@ -146,7 +146,7 @@
 	quest.12CFCA114A05E628.quest_subtitle: "怎么你也少了5种颜色"
 	quest.12CFCA114A05E628.title: "魔法颜料"
 	quest.13599C33C86372CE.title: "绘彩流体节点"
-	quest.179BC15C96873D71.quest_desc: ["&b午夜溶液&r的&e伤害间隔&r变为10gt，&e主世界伤害倍率&r从1.0变为4.0"]
+	quest.179BC15C96873D71.quest_desc: ["&b午夜溶液&r的&e伤害间隔&r变为10gt，&e主世界伤害倍率&r从2.0变为4.0"]
 	quest.179BC15C96873D71.title: "午夜溶液"
 	quest.17EAD2B881581EC8.quest_desc: ["&b板条箱&r可以自由调节容量，在前期没有黄铜科技的时候可以&e用于限制输出数量&r"]
 	quest.19FB78E84BC02171.quest_desc: ["&c请一定保证你的地板不是什么自然方块（比如泥土、草方块、雪块），不然出意外了后果自负&r"]
@@ -156,7 +156,7 @@
 	quest.1AFE35E67823BF42.quest_subtitle: "不建议在家里使用"
 	quest.1B17C842506F76B4.quest_desc: [
 		"&b搅拌器&r在这里显得&c有些低效了&r"
-		"可以使用原版的&b合成器&r来合成&e大小齿轮&r"
+		"可以使用原版的&b合成器&r或是&b机械手&r来合成&e大小齿轮&r"
 	]
 	quest.1B28AA38D2F0F222.quest_desc: ["&b魔盒&r的&e冷却时间&r由40gt变为10gt"]
 	quest.1B28AA38D2F0F222.title: "魔盒的冷却"
@@ -665,6 +665,8 @@
 		"并且&b羊驼砧&r只有在&b磁铁&r&e受到NC更新&r的时候才会吸起来，然后立刻落下去"
 	]
 	quest.7282ED707659A566.title: "部分铁砧修改"
+	quest.7401AA7335DADFAF.quest_desc: ["&b至高木树苗&r长成后&e不会有下垂的原木了&r，所以&b动力锯&r&e可以砍干净了&r"]
+	quest.7401AA7335DADFAF.title: "至高木生长修改"
 	quest.743E3A1B706E1BCE.quest_subtitle: "便宜货"
 	quest.746E6CE3DC7A286B.quest_desc: [
 		"&b毁蚀微生物&r可以转化带有&e下列标签之一&r的方块"
@@ -743,6 +745,7 @@
 	task.1939F932313BA122.title: "我明白了"
 	task.19F01669E697409A.title: "关于物流改动"
 	task.1B425FBFE6E2D436.title: "我明白了"
+	task.1F75D2210757269E.title: "我明白了"
 	task.2210E2F5FCEEC444.title: "Any #spectrum:pigments"
 	task.230A351785A63D39.title: "我明白了"
 	task.240327944F77DF0E.title: "我明白了"
