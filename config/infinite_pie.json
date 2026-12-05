@@ -1,6 +1,6 @@
 {
   "piHunger": 20,
-  "piSaturation": 20.0,
+  "piSaturation": 1.0,
   "piMaxStackSize": 1,
   "piEatingSpeed": 16,
   "piCooldown": false
