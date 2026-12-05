@@ -252,6 +252,10 @@ overworld_sky_mode = "VANILLA"
 	# Default: -1
 	# Range: -1 ~ 1000
 	transcendence_anvil_max_fall_damage = -1
+	#Controls the number of times of ripening non-Budding-Amethyst budding blocks by the Giant Anvil's Shock broken crystals mode
+	# Default: 5
+	# Range: 0 ~ 100
+	broken_crystals_ripen_times = 5
 
 #Adjusts settings related to machines, power transmission, and storage logistics
 [machines]
@@ -491,24 +495,24 @@ overworld_sky_mode = "VANILLA"
 	#Adjusts settings related to the Storage Port
 	[machines.storage_port]
 		#Controls the working interval between the Storage Port's scans and item moves (in ticks)
-		# Default: 5
+		# Default: 4
 		# Range: 1 ~ 1200
 		work_interval = 5
 		#Controls the maximum number of items the Storage Port moves per scan
-		# Default: 64
+		# Default: 128
 		# Range: 1 ~ 1024
 		max_items_per_scan = 64
 
 	#Adjusts settings related to the Hyperdimension Uploader
 	[machines.hyperdimension_uploader]
 		#Controls the working interval of the Hyperdimension Uploader (in ticks)
-		# Default: 5
+		# Default: 4
 		# Range: 1 ~ 1200
-		work_interval = 5
+		work_interval = 4
 		#Controls the maximum number of items the Hyperdimension Uploader moves to the bound storage per scan
-		# Default: 64
+		# Default: 128
 		# Range: 1 ~ 1024
-		max_items_per_scan = 64
+		max_items_per_scan = 128
 
 #Adjusts settings related to enchantments, anvil enchanting limits, and equipment
 [equipment]
