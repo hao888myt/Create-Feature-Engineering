@@ -81,4 +81,15 @@ ServerEvents.tags("block", event => {
     ].forEach(block => {
         event.add("anvilcraft:gem_blocks", block)
     })
+
+    let tank_interact = [
+        "create:fluid_tank",
+        "create_connected:fluid_vessel",
+        "fluidlogistics:multi_fluid_tank",
+        "fluidlogistics:horizontal_multi_fluid_tank",
+        "createdieselgenerators:oil_barrel",
+        "createdieselgenerators:canister",
+    ].forEach(block => {
+        event.add("create_feature_engineering:create_tank_interactable", block)
+    })
 })
