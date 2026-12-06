@@ -19,7 +19,38 @@ ServerEvents.tags("block", event => {
         "fluidlogistics:horizontal_multi_fluid_tank",
         "fluidlogistics:infinite_fluid_tank",
         "createdieselgenerators:canister",
-        "createdieselgenerators:oil_barrel"
+        "createdieselgenerators:oil_barrel",
+        "fluidlogistics:fluid_inventory_access_port",
+        "fluidlogistics:multi_fluid_access_port",
+        "createaddition:liquid_blaze_burner",
+        "create_fantasizing:diamond_fluid_barrel",
+        "create_fantasizing:gold_fluid_barrel",
+        "create_fantasizing:zinc_fluid_barrel",
+        "create_fantasizing:copper_fluid_barrel",
+        "fluidlogistics:copper_basket",
+        "create:spout",
+        "fluidlogistics:mechanical_fluid_gun",
+        "create:item_drain",
+        "vintageimprovements:vacuum_chamber",
+        "ratatouille:compost_tower",
+
+        "anvilcraft:fluid_tank",
+        "anvilcraft:large_fluid_tank",
+        "anvilcraft:storage_fluid_port",
+        "anvilcraft:storage_port_consolidator",
+        "anvilcraft:menger_sponge",
+        "anvilcraft:drain",
+        "anvilcraft:auto_enchanting_table",
+        "anvilcraft:large_cauldron",
+        "anvilcraft:fish_tank",
+        "anvilcraft:celestial_forging_anvil_fluid_interface",
+        "anvilcraft_pigsplus:electric_enchanting_table",
+
+        "starbunclemania:fluid_jar",
+        "starbunclemania:fluid_sourcelink",
+
+        "spectrum:fusion_shrine_basalt",
+        "spectrum:fusion_shrine_calcite",
     ]
 
     faucet_fillable.forEach(block => {
