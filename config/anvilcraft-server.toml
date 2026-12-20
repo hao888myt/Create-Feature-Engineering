@@ -369,7 +369,7 @@ overworld_sky_mode = "VANILLA"
 	neutron_irradiator_radiation_interval = 40
 	#Controls the number of Confined Anvilons the Neutron Irradiator needs to select a type
 	# Default: 6
-	# Range: 1 ~ 9
+	# Range: 1 ~ 8
 	neutron_irradiator_type_threshold = 6
 	#Controls the maximum energy of the Propel Piston (in FE)
 	# Default: 160000000
