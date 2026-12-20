@@ -245,7 +245,7 @@ ServerEvents.recipes(event => {
     conveying_copy.forEach(item => {
         minecraft.crafting_shapeless(Item.of(item, 4), [
             item,
-            'researchd:research_pack[researchd:research_pack="create_feature_engineering:conveying"]'
+            'anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:conveying"]'
         ])
     })
 

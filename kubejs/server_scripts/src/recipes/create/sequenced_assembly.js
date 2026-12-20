@@ -61,7 +61,7 @@ ServerEvents.recipes(event => {
 
 	// 流体研究包
 	transitional_item = "create_feature_engineering:incomplete_research_pack"
-	create.sequenced_assembly(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:fluid"]'),
+	create.sequenced_assembly(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:fluid"]'),
 		"create:fluid_tank", [
 		create.deploying(transitional_item, [transitional_item, "create:item_drain"]),
 		create.deploying(transitional_item, [transitional_item, "create:spout"]),
@@ -70,7 +70,7 @@ ServerEvents.recipes(event => {
 
 	// 智能研究包
 	transitional_item = "create_feature_engineering:incomplete_research_pack"
-	create.sequenced_assembly(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:smart"]'),
+	create.sequenced_assembly(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:smart"]'),
 		"create:precision_mechanism", [
 		create.deploying(transitional_item, [transitional_item, "create:transmitter"]),
 		create.deploying(transitional_item, [transitional_item, "create:electron_tube"]),
@@ -79,7 +79,7 @@ ServerEvents.recipes(event => {
 
 	// 包裹研究包
 	transitional_item = "create_feature_engineering:incomplete_research_pack"
-	create.sequenced_assembly(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:package"]'),
+	create.sequenced_assembly(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:package"]'),
 		"create:chain_conveyor", [
 		create.deploying(transitional_item, [transitional_item, "create:factory_gauge"]),
 		create.deploying(transitional_item, [transitional_item, "create:packager"]),

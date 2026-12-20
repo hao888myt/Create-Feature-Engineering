@@ -1,7 +1,7 @@
 ServerEvents.recipes(event => {
     let vintageimprovements = event.recipes.vintageimprovements
 
-    vintageimprovements.vacuumizing(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:chemical"]', 3),
+    vintageimprovements.vacuumizing(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:chemical"]', 3),
         [
             Ingredient.of("#c:sulfur", 8),
             Item.of("create:sturdy_sheet", 3),

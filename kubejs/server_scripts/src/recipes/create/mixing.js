@@ -14,14 +14,14 @@ ServerEvents.recipes(event => {
     })
 
     // 传动研究包
-    create.mixing(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:conveying"]'), [
+    create.mixing(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:conveying"]'), [
         Item.of("create:shaft", 1),
         Item.of("create:cogwheel", 1),
         Item.of("create:large_cogwheel", 1)
     ]).id(`${global.ModPackId}:conveying`)
 
     // 物流研究包
-    create.mixing(Item.of('researchd:research_pack[researchd:research_pack="create_feature_engineering:logistics"]'), [
+    create.mixing(Item.of('anvilcraft_maltose_plus:research_pack[anvilcraft_maltose_plus:research_pack_id="create_feature_engineering:logistics"]'), [
         "create:cardboard_block",
         "create:belt_connector",
         "create:andesite_funnel"
