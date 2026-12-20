@@ -7,9 +7,6 @@ blueprintCarrierItem = "create_feature_engineering:blue_print"
 developerMode = false
 #Default editable value for newly created scenes and scenes without an explicit editable flag.
 defaultEditable = true
-#Show the text progress panel by default when opening a Ponder scene.
-#Right-click the Comfy Reading button to toggle this default; left-click toggles the current panel.
-defaultTextProgress = true
 #Automatically sync server Ponder scenes and their structures: 'auto', 'on', or 'off'.
 #Auto disables syncing in singleplayer and enables it in multiplayer, including LAN worlds.
 #Off stays disabled across reconnects. Manual pulls and conflict resolution remain available.
