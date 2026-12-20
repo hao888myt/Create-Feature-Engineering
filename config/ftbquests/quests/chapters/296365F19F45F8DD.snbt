@@ -325,10 +325,10 @@
 			icon: {
 				id: "spectrum:pedestal_all_basic"
 			}
-			id: "64312F5DEA233569"
+			id: "0E8E38A78932F5C0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "7298867EE298F7F9"
+				id: "71687E0D66593C32"
 				type: "checkmark"
 			}]
 			x: -1.5d

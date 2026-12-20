@@ -6,9 +6,9 @@
 	group: "07B4594E62BCD622"
 	icon: {
 		components: {
-			"researchd:research_pack": "create_feature_engineering:package"
+			"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:package"
 		}
-		id: "researchd:research_pack"
+		id: "anvilcraft_maltose_plus:research_pack"
 	}
 	id: "1D6F6AD4B47EB32F"
 	images: [ ]

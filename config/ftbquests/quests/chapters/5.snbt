@@ -5,9 +5,9 @@
 	group: "73901F8574D43516"
 	icon: {
 		components: {
-			"researchd:research_pack": "create_feature_engineering:electrical"
+			"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:electrical"
 		}
-		id: "researchd:research_pack"
+		id: "anvilcraft_maltose_plus:research_pack"
 	}
 	id: "63D52EC4CA81E4DB"
 	images: [ ]

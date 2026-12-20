@@ -254,5 +254,33 @@
 			x: 12.0d
 			y: 2.5d
 		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "fluidlogistics:faucet"
+			}
+			id: "151E5BFC59AD2C32"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5FEB517BFA364A02"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:item_drain"
+			}
+			id: "6DF26262D193285C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5DC5F8009E03849F"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: -0.5d
+		}
 	]
 }

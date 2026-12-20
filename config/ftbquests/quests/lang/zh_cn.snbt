@@ -119,6 +119,11 @@
 	]
 	quest.0E763CBABF6AF58B.quest_subtitle: "物联网"
 	quest.0E763CBABF6AF58B.title: "绘彩网络"
+	quest.0E8E38A78932F5C0.quest_desc: [
+		"光谱世界的配方解锁功能是进度驱动的，所以想要同步解锁的配方，就需要同步进度"
+		"指令为/spectrum advancement_sync create <玩家名/@a> SPECTRUM_ALL"
+	]
+	quest.0E8E38A78932F5C0.title: "关于进度同步"
 	quest.0F22198E4ED3E28B.quest_subtitle: "奴役星宝石兽是可耻的！"
 	quest.0F51DA3ADABDFEF6.quest_desc: [
 		"&e树脂&r经过&b烘烤&r后，就变成了富有弹性的&e橡胶&r，是制作传送带的好原料"
@@ -146,6 +151,13 @@
 	quest.12CFCA114A05E628.quest_subtitle: "怎么你也少了5种颜色"
 	quest.12CFCA114A05E628.title: "魔法颜料"
 	quest.13599C33C86372CE.title: "绘彩流体节点"
+	quest.151E5BFC59AD2C32.quest_desc: [
+		"&b水龙头&r会往带有&e#fluidlogistics:faucet_fillable&r标签的流体容器&e传输流体&r"
+		""
+		"而整合包为&e大部分流体容器都&r添加了这个标签"
+		"&7（水龙头锅炉，启动！）"
+	]
+	quest.151E5BFC59AD2C32.title: "水龙头"
 	quest.179BC15C96873D71.quest_desc: ["&b午夜溶液&r的&e伤害间隔&r变为10gt，&e主世界伤害倍率&r从2.0变为4.0"]
 	quest.179BC15C96873D71.title: "午夜溶液"
 	quest.17EAD2B881581EC8.quest_desc: ["&b板条箱&r可以自由调节容量，在前期没有黄铜科技的时候可以&e用于限制输出数量&r"]
@@ -564,11 +576,6 @@
 		"机械动力原版的砂纸&c实在是太易耗了&r..."
 		"你可以用&b砂带磨床&r或者&b喷砂&r来处理&e玫瑰石英&r"
 	]
-	quest.64312F5DEA233569.quest_desc: [
-		"光谱世界的配方解锁功能是进度驱动的，所以想要同步解锁的配方，就需要同步进度"
-		"指令为/spectrum advancement_sync create <玩家名/@a> SPECTRUM_ALL"
-	]
-	quest.64312F5DEA233569.title: "关于进度同步"
 	quest.643FA80CBF18BC07.quest_subtitle: "毁灭亦是新生"
 	quest.644A0F02FDC0931D.quest_desc: [
 		"&b机械手&r现在可以&e立刻排出&r多余的物品，而不是停下20gt后才能排出"
@@ -632,6 +639,12 @@
 	quest.6A3C1BF7C5B49803.title: "Wololo之魔符"
 	quest.6B3B541529E18003.quest_desc: ["当微生物&e周边有NC更新的时候&r&7（例如方块放置/破坏）&r，它会在&e10gt&r后尝试转化周边的方块"]
 	quest.6B3B541529E18003.title: "微生物蔓延"
+	quest.6DF26262D193285C.quest_desc: [
+		"&b分液池&r可以&e使用扳手来进行合并&r"
+		""
+		"而物品在&b分液池&r上滚动&e耗时10gt&r"
+	]
+	quest.6DF26262D193285C.title: "分液池"
 	quest.6F83624E8C356815.quest_desc: [
 		"&b催熟机&r转速与&e催熟次数&r的关系如下："
 		"低速：10次    中速：15次"
@@ -789,8 +802,10 @@
 	task.5C661805259A3EFA.title: "我明白了"
 	task.5CF78E4F52D7F530.title: "Any #create_feature_engineering:magic_saplings"
 	task.5D094228E4CAAA05.title: "我明白了"
+	task.5DC5F8009E03849F.title: "我明白了"
 	task.5F0378DFB8D98679.title: "观察：紫水晶母岩"
 	task.5F3F55AC8B0FB212.title: "我明白了"
+	task.5FEB517BFA364A02.title: "我明白了"
 	task.60B9B2E27CFBE4FD.title: "我明白了"
 	task.63CF71C6E6B87AF8.title: "Any #c:plates/copper"
 	task.6533770563ECD5CC.title: "我明白了"
@@ -807,7 +822,7 @@
 	task.6FA511487ACECD24.title: "我明白了"
 	task.6FCB9D0EAB22F367.title: "魔法入门"
 	task.7021CD3E73185AE5.title: "我明白了"
-	task.7298867EE298F7F9.title: "我明白了"
+	task.71687E0D66593C32.title: "我明白了"
 	task.72C7945166DD86D9.title: "Any #minecraft:logs"
 	task.756AF14167A55FDD.title: "我明白了"
 	task.789B66F2542FB5FA.title: "我明白了"

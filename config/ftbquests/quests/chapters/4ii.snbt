@@ -5,9 +5,9 @@
 	group: "73901F8574D43516"
 	icon: {
 		components: {
-			"researchd:research_pack": "create_feature_engineering:chemical"
+			"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:chemical"
 		}
-		id: "researchd:research_pack"
+		id: "anvilcraft_maltose_plus:research_pack"
 	}
 	id: "2704B6D1DB338862"
 	images: [ ]
@@ -25,6 +25,12 @@
 			]
 			entity_vis_size: 1.0f
 			hide_dependent_lines: true
+			icon: {
+				components: {
+					"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:chemical"
+				}
+				id: "anvilcraft_maltose_plus:research_pack"
+			}
 			id: "2746729863E50C60"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
@@ -33,7 +39,7 @@
 				consume_items: true
 				count: 512L
 				id: "74B252068EC93C26"
-				item: { components: { "researchd:research_pack": "create_feature_engineering:chemical" }, count: 1, id: "researchd:research_pack" }
+				item: { components: { "anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:chemical" }, count: 1, id: "anvilcraft_maltose_plus:research_pack" }
 				type: "item"
 			}]
 			x: 0.0d

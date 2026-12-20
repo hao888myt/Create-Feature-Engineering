@@ -5,9 +5,9 @@
 	group: "73901F8574D43516"
 	icon: {
 		components: {
-			"researchd:research_pack": "create_feature_engineering:smart"
+			"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:smart"
 		}
-		id: "researchd:research_pack"
+		id: "anvilcraft_maltose_plus:research_pack"
 	}
 	id: "4C63B9A029B53396"
 	images: [ ]
@@ -28,9 +28,9 @@
 			hide_dependent_lines: true
 			icon: {
 				components: {
-					"researchd:research_pack": "create_feature_engineering:smart"
+					"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:smart"
 				}
-				id: "researchd:research_pack"
+				id: "anvilcraft_maltose_plus:research_pack"
 			}
 			id: "62507B3AB28E1BFC"
 			quest_enhance_disable_scroll_paging: false
@@ -39,10 +39,10 @@
 				id: "4DEB51471A93D174"
 				item: {
 					components: {
-						"researchd:research_pack": "create_feature_engineering:smart"
+						"anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:smart"
 					}
 					count: 1
-					id: "researchd:research_pack"
+					id: "anvilcraft_maltose_plus:research_pack"
 				}
 				type: "item"
 			}]
@@ -52,7 +52,7 @@
 				consume_items: true
 				count: 512L
 				id: "4B5FA1BC30DBC297"
-				item: { components: { "researchd:research_pack": "create_feature_engineering:smart" }, count: 1, id: "researchd:research_pack" }
+				item: { components: { "anvilcraft_maltose_plus:research_pack_id": "create_feature_engineering:smart" }, count: 1, id: "anvilcraft_maltose_plus:research_pack" }
 				type: "item"
 			}]
 			x: -5.0d
