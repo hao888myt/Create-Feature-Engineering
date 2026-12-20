@@ -12,7 +12,7 @@ MaltoseEvents.researchPack(event => {
     let priority = 0
 
     for (let [id, pack] of Object.entries(research_packs)) {
-        event.create(id)
+        event.create(`${global.ModPackId}:${id}`)
             .color(pack.color, pack.disable_hsv)
             .priority(priority)
             .name(`${pack.name}研究包`)
@@ -184,7 +184,7 @@ MaltoseEvents.research(event => {
         .pack(rp.conveying, 16, 100)
         .pack(rp.logistics, 16, 100)
         .pack(rp.fluid, 16, 100)
-        .unlockRecipe("kubejs:kjs/createdieselgenerators_basin_lid")
+        .unlockRecipe("minecraft:kjs/createdieselgenerators_basin_lid")
         .requiresAll("fluid")
 
     event.create("faucet")
